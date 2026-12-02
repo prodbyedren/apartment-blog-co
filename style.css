@@ -73,3 +73,9 @@ textarea{resize:vertical}
 @media(max-width:570px){.wrap{width:calc(100% - 2rem)}.bar{display:block;padding-block:.8rem}.bar nav{margin-top:.55rem}.grid{grid-template-columns:1fr}.foot{display:block}.foot>a{display:inline-block;margin-top:.75rem}}
 
 .inquiry-draft{margin-top:1rem}
+
+.sample-feature{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem 2rem;background:#e6eee4}
+.sample-feature p:last-child{margin-bottom:0}
+.process{padding-left:1.4rem;gap:1rem 2rem}
+.process li{padding-right:.5rem}
+.process li::marker{font-weight:750}

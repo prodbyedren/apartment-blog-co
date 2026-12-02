@@ -17,3 +17,7 @@ Import this GitHub repository as a Pages project with production branch `main`, 
 Once live, verify `/sitemap.xml` and `/robots.txt` on the production host. Add the production URL as a URL-prefix property in Google Search Console, verify ownership, and submit `sitemap.xml`.
 
 The inquiry form prepares a draft on the page. Visitors can copy it or open a prefilled Gmail compose window, then send it themselves. The website does not store submissions or send email.
+
+## Direct inquiry delivery
+
+Create and verify a Formspree form for the business inbox. In Cloudflare Pages, add the form ID (the part after `/f/`) as the production build variable `FORMSPREE_FORM_ID` and redeploy. The contact form will submit directly through Formspree after the next build. Until the variable is set, the contact page provides its on-page email draft and copy flow.

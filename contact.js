@@ -5,7 +5,28 @@ if ([...packageField.options].some((option) => option.value === requestedPackage
   packageField.value = requestedPackage;
 }
 
-if (!form.hasAttribute('action')) enableEmailDraft();
+if (new URLSearchParams(location.search).get('test') === '1') {
+  enableTestInquiry();
+} else if (!form.hasAttribute('action')) {
+  enableEmailDraft();
+}
+
+function enableTestInquiry() {
+  const submit = form.querySelector('button[type="submit"]');
+  const hint = form.querySelector('.hint');
+  const status = document.createElement('p');
+  status.className = 'hint';
+  status.setAttribute('role', 'status');
+  hint.textContent = 'Test mode. Use sample details. Nothing is sent or saved.';
+  submit.textContent = 'Send test inquiry';
+  submit.disabled = false;
+  form.append(status);
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    status.textContent = 'Test complete. The form accepted your details and did not send an email.';
+  });
+}
 
 function enableEmailDraft() {
   const recipient = 'apartmentblogco@gmail.com';

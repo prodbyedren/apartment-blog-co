@@ -3,9 +3,23 @@
   "category": "Editorial planning",
   "description": "Build a repeatable monthly publishing schedule around renter questions, leasing priorities and seasonal topics.",
   "sections": [
-    ["Gather topics from the leasing office", "Ask leasing staff for recurring tour and move-in questions. Write those questions down in the renter’s words. Choose topics that suit the property’s current needs, whether the team is launching new floor plans or updating its move-in materials."],
-    ["Give each draft a clear brief", "A practical brief includes the reader’s question, working title, publishing date, reviewer and a destination for the article’s main link. Keep a field for facts to verify, such as hours, fees, amenities and availability."],
-    ["Balance evergreen and seasonal articles", "For the first month, pair a tour checklist with a guide to local errands. The next month, publish a floor-plan comparison and a moving-day article. Schedule time-sensitive topics early enough for readers to use them."],
-    ["Make space for updates", "Set aside a review date when you publish. An article about moving can be useful year after year, but its policy details may change. Record the date of the latest review and assign the next one to a named owner."]
+    [
+      "Build one brief per article",
+      "Start with a shared spreadsheet. Give each article a row with the renter question, working title, intended reader, draft owner, reviewer, publish date, source for property facts and destination for the main link. Add a review date for details that can change.",
+      "Have the leasing team supply questions and verify property facts. Assign one person to approve the draft and one person to publish. If one person handles both, put their name in both columns so the handoff stays clear."
+    ],
+    [
+      "Plan a month of posts around leasing decisions",
+      "Week 1: Publish a tour checklist and link it to scheduling. Week 2: Compare two floor-plan types and link to current layouts. Week 3: Publish a guide to local errands and verify hours or routes with the relevant businesses and transit provider. Week 4: Explain move-in day and link to current resident instructions or a leasing contact.",
+      "If you publish twice a month, start with the tour checklist and the floor-plan guide. Pick a schedule your team can maintain and leave space to update existing articles when fees, hours or policies change."
+    ],
+    [
+      "Set deadlines before assigning the draft",
+      "For a Friday publish date, collect details on Monday, send a draft by Wednesday and have the reviewer resolve questions by Thursday. List missing facts as comments in the draft so the reviewer can answer them in one pass. If the team cannot confirm a policy or fee, hold that passage until the information is available."
+    ],
+    [
+      "Review the calendar at month-end",
+      "Record the published URL, check that its main link works, and note whether the leasing team shared the article. If you track search and site activity, record organic clicks and onward visits to the next-step page. Use those observations and fresh leasing questions to choose the next month’s topics."
+    ]
   ]
 }

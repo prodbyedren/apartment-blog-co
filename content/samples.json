@@ -1,5 +1,77 @@
 [
-  {"slug":"plano-apartment-search","title":"What to look for when renting an apartment in Plano","category":"Local guide","description":"A practical guide to comparing locations, floor plans and the cost of renting in Plano.","sections":[["Test the trips you make often","Map the trip to work, groceries and the places you visit each week. Check travel times around the hours you normally leave. If you use transit, verify the nearest stop and current schedules before narrowing your list."],["Compare more than base rent","Ask for an itemized list of recurring charges and one-time costs. Write down the rent, included utilities, parking and any fees that apply to your household. Use the same checklist for each community so you can compare them fairly."],["Bring your measurements to the tour","Measure larger furniture and check room dimensions, stairways and door openings. Ask whether the apartment you’re touring has the same layout and finishes as the one you would rent."]]},
-  {"slug":"pet-friendly-apartments","title":"How to find an apartment that works for you and your pet","category":"Renter guide","description":"Questions to ask about pet policies, apartment layouts and everyday routines.","sections":[["Request the current pet policy","Ask the leasing office for its written pet policy and an itemized list of any deposits, fees and monthly charges that apply. If you have more than one pet, confirm how the community handles multiple pets."],["Picture an ordinary weekday","Walk the route from the apartment to the nearest outdoor area. Look for waste stations and shaded stretches if you expect to walk in the afternoon. Inside, consider where you’ll put food, water and supplies without blocking your usual path."],["Check details before applying","Ask whether the unit you’re considering has the same flooring as the model. Confirm any questions with the leasing office and keep the current written policy handy when you review your lease."]]},
-  {"slug":"apartment-amenities","title":"Apartment amenities that make everyday living easier","category":"Amenities guide","description":"Compare apartment amenities by how often you’d use them and how they fit your everyday routine.","sections":[["Walk through a typical day","Make a short list of amenities you would use in the morning, during work and on weekends. A package room might matter if you receive frequent deliveries. A work lounge might be worth a closer look if you work from home."],["Ask how access works","Find out when each shared space is open, whether reservations are required and if there are additional fees. Check how deliveries are handled and whether the package area fits your pickup schedule."],["Check the essentials in the actual home","Test storage, countertop space and laundry access in the layout you’re considering. If you tour a model, ask the leasing team to confirm which features are included in the apartment available to lease."]]}
+  {
+    "slug": "plano-apartment-search",
+    "title": "What to look for when renting an apartment in Plano",
+    "category": "Local guide",
+    "description": "A practical guide to comparing locations, floor plans and the cost of renting in Plano.",
+    "sections": [
+      [
+        "Compare locations by the trips you actually make",
+        "Make a short list of your weekly destinations and map them from each apartment address. A home near Downtown Plano may suit someone who wants to test a trip from Downtown Plano Station, while a home near Legacy West may make sense if most of your errands or work appointments are nearby. Check the trip at the hour you normally travel.",
+        "If you’ll ride transit, check the walking route to the stop and the schedule for your typical return trip. If you drive, ask where residents and guests park, whether spaces are assigned and whether a parking charge applies."
+      ],
+      [
+        "Write down the full cost for each apartment",
+        "Ask for a written estimate for the exact apartment and lease term. On one line, list base rent and recurring charges that apply to you. On another, list amounts due before or at move-in. Keep variable utilities separate if you only have an estimate.",
+        "For example, an apartment with $1,450 in base rent and $90 in recurring charges would come to $1,540 before variable utilities. A second apartment at $1,495 with $25 in recurring charges would come to $1,520 on the same basis. These figures are illustrative. Request property-specific numbers and ask how any advertised special is applied."
+      ],
+      [
+        "Tour with your furniture measurements",
+        "Bring measurements for your largest pieces, including the length and depth of your sofa and the clearance for your bed and desk. Check the route from parking to the apartment, including door openings, elevator size and tight turns. Ask whether the unit you’re considering matches the model in layout, finishes and included appliances."
+      ],
+      [
+        "Use one checklist before applying",
+        "For each apartment, note the unit number, lease term, total recurring cost, move-in total, earliest available date and commute. Write down any unanswered questions. Ask the leasing team to confirm costs and key policies in writing before you submit an application."
+      ]
+    ]
+  },
+  {
+    "slug": "pet-friendly-apartments",
+    "title": "How to find an apartment that works for you and your pet",
+    "category": "Renter guide",
+    "description": "Questions to ask about pet policies, apartment layouts and everyday routines.",
+    "sections": [
+      [
+        "Ask for the current pet policy in writing",
+        "Before applying, tell the leasing office what kind of pet you have and ask for the current written policy. Confirm the number of pets allowed, any restrictions that apply, and what paperwork you need. Ask whether the policy differs between buildings or floor plans you’re considering.",
+        "Request an itemized breakdown of any deposit, one-time fee and monthly pet rent. Ask which amounts apply per pet and which apply per household. Keep recurring pet rent in your monthly budget and list one-time charges with your move-in costs."
+      ],
+      [
+        "Test the daily walk from the actual apartment",
+        "Walk from the unit to the nearest outdoor area. Take the route you’d use for an early-morning or late-night trip and check the stairs, elevator access, lighting and distance to waste stations. If a dog park is a selling point, look at its surface, maintenance and entry gates during your tour.",
+        "Ask where pets can go on the property and where they need to be leashed. If you work long hours, consider the route a dog walker would take and ask how visitor access works."
+      ],
+      [
+        "Check the layout for your pet’s routine",
+        "Decide where food and water bowls, a crate or a litter box would go. Check whether those spots leave enough room to walk through the apartment. If you toured a model, verify the actual unit’s flooring and whether the balcony or patio has any relevant restrictions.",
+        "Make a short comparison for each apartment: written policy, recurring pet cost, move-in charges, outdoor route and any questions about the unit. Confirm those details with the leasing office before applying."
+      ]
+    ]
+  },
+  {
+    "slug": "apartment-amenities",
+    "title": "Apartment amenities that make everyday living easier",
+    "category": "Amenities guide",
+    "description": "Compare apartment amenities by how often you’d use them and how they fit your everyday routine.",
+    "sections": [
+      [
+        "Start with the amenities you’d use in an ordinary week",
+        "Write down three things that would make your week easier. If you receive packages often, start with the delivery setup. If you work remotely, check the work lounge during the hours you’d use it. If you do laundry several times a week, prioritize where machines are located and whether they come with the apartment.",
+        "On the tour, ask to see the amenity itself. A photo of a lounge won’t tell you whether there are enough outlets, whether you can take a call there or how often you’ll find a seat."
+      ],
+      [
+        "Ask about access, hours and cost",
+        "For package lockers, ask how oversized items are handled and how long deliveries can stay in the locker. For coworking rooms, ask about hours, Wi-Fi, private calls and reservations. For gyms, check which equipment is available and whether access hours fit your schedule.",
+        "If parking matters, walk from the space you’d likely use to the building entrance. Ask whether a spot is included, assigned or available for an extra charge. If you expect guests, ask where they can park and how they gain access."
+      ],
+      [
+        "Confirm the features in your actual unit",
+        "Use the tour to verify outlets, kitchen prep space, closet storage, laundry hookups and window placement. If you’re shown a model, ask what differs in the unit you’d rent. Note which features are included in your lease and which come with an optional charge."
+      ],
+      [
+        "Make a quick decision sheet",
+        "For each property, list your three priorities, the hours or access rules that matter, any extra monthly costs and what you still need to verify. If two apartments have similar total costs, compare the features you’d actually use each week. That gives each amenity a concrete role in your decision."
+      ]
+    ]
+  }
 ]

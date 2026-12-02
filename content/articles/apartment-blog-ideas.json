@@ -3,9 +3,21 @@
   "category": "Content strategy",
   "description": "Turn the questions your leasing team hears every week into useful articles that help prospective renters plan their next step.",
   "sections": [
-    ["Start with real leasing questions", "Ask your team what prospects want to know before booking a tour. Group recurring questions by subject, such as parking, pets, floor plans or move-in timing. If renters often ask whether they need to reserve a moving elevator, that’s a stronger starting point than a generic post about apartment living."],
-    ["Make your community guides specific", "Show readers how to compare apartment layouts, what to bring on a tour or how to check whether a favorite piece of furniture will fit. A neighborhood guide can cover transit stops, grocery options and parks. Verify details with the original source and link to it when details may change."],
-    ["Give each article a next step", "A floor-plan comparison can link to current layouts. A pet article can point to current community policies. A tour checklist can link to scheduling. Pick the action that makes sense after reading the article and give the link a descriptive label."],
-    ["Choose a first month of topics", "Start with a tour checklist, a move-in guide, a floor-plan comparison and a neighborhood orientation. Ask the leasing team to review each draft for property-specific details before it goes live."]
+    [
+      "Start with questions renters already ask",
+      "Pull questions from tour follow-ups, inquiry emails and move-in calls. Ask each leasing team member for three questions they answered that week. Write them down in the renter’s words, then group them by the decision the reader is trying to make.",
+      "A question such as “Can I fit a desk in the one-bedroom?” gives you a clearer brief than “Write about floor plans.” Ask the team for dimensions, show readers where to measure, and link to the current layout page."
+    ],
+    [
+      "Choose from eight topics with a clear next step",
+      "Before a tour, publish an apartment tour checklist or a guide to comparing floor plans. Link the checklist to tour scheduling and the layout guide to your current floor plans.",
+      "Before an application, explain how to compare monthly costs or what to ask about parking. Use the pricing or parking page as the next step when the community has one. Confirm which costs are recurring and which are due once.",
+      "For readers exploring the area, write a guide to everyday errands or a guide to transit options near the property. Verify hours, stops and routes before publishing. For future residents, create a move-in day checklist or an amenity access guide. Point them to current resident instructions or the leasing office."
+    ],
+    [
+      "Turn one question into a useful article",
+      "For a tour checklist, organize the piece around what to bring, what to check in the actual apartment and what to ask before leaving. Include examples such as measuring a sofa, confirming which unit is available and asking for an itemized cost estimate.",
+      "Give the draft to a leasing team member to verify. After publishing, share it in pre-tour emails and note which follow-up questions still come in. Those questions can become your next revision or article."
+    ]
   ]
 }

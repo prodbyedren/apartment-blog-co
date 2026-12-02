@@ -15,9 +15,7 @@ const articles = await Promise.all((await readdir('content/articles')).filter((f
 articles.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.title.localeCompare(b.title));
 const samples = await read('content/samples.json');
 const featuredSample = samples.find(({slug}) => slug === 'plano-apartment-search');
-const formId = process.env.FORMSPREE_FORM_ID?.trim();
-if (formId && !/^[a-z0-9]+$/i.test(formId)) throw new Error('FORMSPREE_FORM_ID must be a form ID');
-const formEndpoint = formId ? 'https://formspree.io/f/' + formId : '';
+const inquiryForm = 'https://docs.google.com/forms/d/e/1FAIpQLScHRhtAh1fnETZthKK8o7rmBUwgf5GxhB9Ln4hJjWhxFA354g/viewform';
 
 const button = (label, href, secondary = false) => `<a class="button${secondary ? ' outline' : ''}" href="${escape(href)}">${escape(label)} <span aria-hidden="true">↗</span></a>`;
 const logo = `<a class="brand" href="/"><span class="mark" aria-hidden="true">▥</span>${brand}</a>`;
@@ -64,7 +62,7 @@ page('/pricing/', 'Monthly apartment blog pricing', 'Compare Starter at $149, Gr
 page('/portfolio/', 'Apartment blog writing portfolio', 'Read sample apartment blog articles on local apartment searches, pet-friendly living and community amenities.', `<div class="wrap">${intro('Writing portfolio','See our work.','Read sample articles showing how we write about local apartment searches, amenities and everyday renter questions.')}${cards(samples,'/portfolio/')}${cta}</div>`);
 page('/blog/', 'Multifamily marketing blog', 'Practical ideas for apartment marketing, leasing content and planning a consistent community blog.', `<div class="wrap">${intro('The journal','Multifamily marketing insights.','Practical advice for apartment marketers and leasing teams planning their next article.')}${cards(articles,'/blog/')}${cta}</div>`);
 page('/contact/', 'Contact and request an apartment blog sample', 'Contact Apartment Blog Co. about monthly blog writing or request a complimentary article for your apartment community.', `<div class="wrap">${intro('Contact','Let’s talk about your community.','Tell us what you’d like your blog to cover. Qualified prospective clients can request a complimentary sample article.')}
-<div class="contact-grid"><div class="card"><h2>Email us</h2><a class="textlink" href="#inquiry">${email}</a><p>Include your community name, website and the topics you’d like to cover.</p></div><form class="card" id="inquiry"${formEndpoint ? ` method="post" action="${escape(formEndpoint)}"` : ''}><h2>Tell us about your project</h2><label>Name<input name="name" autocomplete="name" required maxlength="100"></label><label>Email<input name="email" type="email" autocomplete="email" required maxlength="150"></label><label>Community or company<input name="community" autocomplete="organization" required maxlength="150"></label><label>Interested in<select name="package"><option>Complimentary sample</option><option>Starter</option><option>Growth</option><option>Authority</option><option>General inquiry</option></select></label><label>What are you looking for?<textarea name="message" rows="4" maxlength="1000"></textarea></label>${formEndpoint ? '<p class="hint">Your inquiry will be delivered to Apartment Blog Co. through Formspree.</p><button class="button" type="submit">Send inquiry</button>' : `<p class="hint">Prepare and copy your message to send by email.</p><button class="button" type="submit" disabled>Prepare inquiry</button><noscript><p>Enable JavaScript to prepare a draft, or email ${email} directly.</p></noscript>`}</form><section class="card inquiry-draft" id="inquiry-draft" aria-labelledby="draft-heading" hidden><h2 id="draft-heading" tabindex="-1">Your inquiry is ready</h2><p>Send this draft to <strong>${email}</strong>. Preparing it here does not send it.</p><label>Email draft<textarea id="draft-text" rows="9" readonly></textarea></label><div class="actions"><button class="button outline" id="draft-copy" type="button">Copy draft</button></div><p class="hint" id="draft-status" role="status"></p></section></div></div><script src="/contact.js" defer></script>`);
+<div class="card inquiry-embed"><p>Complete the inquiry below. <a class="textlink" href="${inquiryForm}">Open the form directly in a separate page</a> if it doesn’t load here.</p><iframe title="Apartment Blog Co. Client Inquiry" src="${inquiryForm}?embedded=true" width="640" height="1100"></iframe></div></div>`);
 for (const [items, base, label] of [[articles,'/blog/','Blog'],[samples,'/portfolio/','Portfolio']]) {
   for (const item of items) {
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug)) throw new Error('Invalid article slug: '+item.slug);
@@ -82,7 +80,7 @@ async function save(path, data) {
   await writeFile(file,data);
 }
 for (const [path, markup] of pages) await save(path === '/404.html' ? '404.html' : path.slice(1)+'index.html',markup);
-for (const file of ['style.css','contact.js','favicon.svg']) await copyFile(file,join(output,file));
+for (const file of ['style.css','favicon.svg']) await copyFile(file,join(output,file));
 const redirects = routes.map(([path]) => [path.slice(0,-1),path]);
 redirects.push(...articles.map(({slug}) => ['/'+slug,'/blog/'+slug+'/']));
 await save('_redirects', redirects.map(([from,to]) => `${from}.html ${to} 301\n${from} ${to} 301`).join('\n')+'\n');

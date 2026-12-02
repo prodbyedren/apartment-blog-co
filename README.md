@@ -16,4 +16,4 @@ Import this GitHub repository as a Pages project with production branch `main`, 
 
 Once live, verify `/sitemap.xml` and `/robots.txt` on the production host. Add the production URL as a URL-prefix property in Google Search Console, verify ownership, and submit `sitemap.xml`.
 
-The Contact page embeds the published Google Form owned by Apartment Blog Co. Responses are available from the form editor in Google Forms.
+The Contact page links to the published Google Form owned by Apartment Blog Co. Responses are available from the form editor in Google Forms.

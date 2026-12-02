@@ -76,4 +76,3 @@ footer{margin-top:3rem;border-top:1px solid var(--line);color:var(--muted)}
 .process li{padding-right:.5rem}
 .process li::marker{font-weight:750}
 
-.inquiry-embed iframe{display:block;width:100%;border:0}

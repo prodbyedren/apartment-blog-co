@@ -33,7 +33,6 @@ function enableEmailDraft() {
   const draft = document.querySelector('#inquiry-draft');
   const draftText = document.querySelector('#draft-text');
   const draftStatus = document.querySelector('#draft-status');
-  const gmailLink = document.querySelector('#draft-gmail');
 
   form.addEventListener('submit', (event) => {
     event.preventDefault();
@@ -48,9 +47,6 @@ function enableEmailDraft() {
       fields.get('message')
     ].join('\n');
 
-    const gmail = new URL('https://mail.google.com/mail/');
-    gmail.search = new URLSearchParams({view: 'cm', fs: '1', to: recipient, su: subject, body});
-    gmailLink.href = gmail.href;
     draftText.value = 'To: ' + recipient + '\nSubject: ' + subject + '\n\n' + body;
     draftStatus.textContent = '';
     draft.hidden = false;

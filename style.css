@@ -71,3 +71,5 @@ textarea{resize:vertical}
 .hint{font-size:.95rem}
 @media(max-width:800px){.hero-grid,.contact-grid{grid-template-columns:1fr}.art{min-height:0;max-width:480px;width:100%;aspect-ratio:1.25}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:570px){.wrap{width:calc(100% - 2rem)}.bar{display:block;padding-block:.8rem}.bar nav{margin-top:.55rem}.grid{grid-template-columns:1fr}.foot{display:block}.foot>a{display:inline-block;margin-top:.75rem}}
+
+.inquiry-draft{margin-top:1rem}

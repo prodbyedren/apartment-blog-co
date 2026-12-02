@@ -16,4 +16,4 @@ Import this GitHub repository as a Pages project with production branch `main`, 
 
 Once live, verify `/sitemap.xml` and `/robots.txt` on the production host. Add the production URL as a URL-prefix property in Google Search Console, verify ownership, and submit `sitemap.xml`.
 
-The inquiry form prepares a draft in the visitor’s email app. The website does not store or transmit form submissions itself.
+The inquiry form prepares a draft on the page. Visitors can copy it or open a prefilled Gmail compose window, then send it themselves. The website does not store submissions or send email.

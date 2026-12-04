@@ -69,6 +69,7 @@ const cards = (items, base) => `<div class="grid">${items.map(({slug, title, des
 page('/', 'SEO blog writing for apartments and extended-stay properties', 'Worldwide SEO blogging for apartments, student housing, build-to-rent, senior living, serviced apartments and extended-stay hotels. From $149/month.', `
 <section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">Multifamily content studio</p><h1>Professional blogging. <em>Exclusively for the apartment and extended-stay industry.</em></h1><p class="lede">Help renters and guests discover your property with professional SEO articles. More than 20 years of industry experience. Packages from $149/month.</p><div class="actions">${button('Request a free blog article', '/contact/')}${button('See our published work', '/portfolio/#published-work', true)}</div><p>Try a complimentary property-specific article, with no obligation.</p></div>
 <div class="art" aria-hidden="true"><div class="building"></div><div class="art-caption"><span>Apartment Blog Co.</span><span>Multifamily editorial studio</span></div></div></div></section>
+${industriesSection}
 ${benefitsSection}
 <section class="wrap section"><p class="eyebrow">Monthly packages</p><h2>Choose your publishing pace.</h2>${pricing}<p><a class="textlink" href="/pricing/">See all package details ↗</a></p></section>
 ${sampleFeature}

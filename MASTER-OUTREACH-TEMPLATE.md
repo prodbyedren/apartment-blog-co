@@ -6,7 +6,7 @@ Subject: [Property name] — Complimentary SEO Blog Article
 
 Hello [verified first name],
 
-My name is Bryan Williams, founder of Apartment Blog Co. With **20 years of experience in apartment locating and blogging**, including operating https://www.secondchanceleasingdallas.com/, I specialize in professional SEO blog writing exclusively for the apartment industry.
+My name is Bryan Williams, founder of Apartment Blog Co. With **20 years of experience in apartment locating and blogging**, including operating https://www.secondchanceleasingdallas.com/, I specialize in professional SEO blog writing exclusively for the apartment and extended-stay industry.
 
 I was particularly impressed by [verified property-specific details].
 
@@ -53,7 +53,7 @@ Best regards,
 
 Bryan Williams  
 Founder | Apartment Blog Co.  
-Professional Blogging. Exclusively for the Apartment Industry.  
+Professional Blogging. Exclusively for the Apartment & Extended-Stay Industry.  
 Phone: +1 972-748-3705  
 Email: apartmentblogco@gmail.com  
 5424 Rufe Snow Dr, Ste 304  
@@ -63,3 +63,6 @@ United States
 SEO results vary based on competition, market conditions and website performance.
 
 I found your business contact information on [verified source]. This email is a business solicitation. To stop receiving future emails, simply reply “Unsubscribe.”
+
+## Worldwide prospecting scope
+Target traditional and luxury apartments, multifamily management companies, build-to-rent, student housing, independent senior living, corporate housing, furnished and serviced apartments, aparthotels and extended-stay hotels worldwide. Prioritize multi-property operators. Aparthotels and extended-stay hotels remain under Apartment Blog Co. until Hotel Blog Co. is operational. Tailor terminology, benefits, topics and CTA to the property and country. For hospitality, direct bookings means linking to the client's existing reservation page, not managing reservations. Keep pricing and complimentary sample unchanged.

@@ -13,6 +13,23 @@ const articles = await Promise.all((await readdir('content/articles')).filter((f
   ...await read(join('content/articles', file)), slug: file.slice(0,-5)
 })));
 articles.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.title.localeCompare(b.title));
+
+// Editorial stock photography from Unsplash; images illustrate topics, not specific properties.
+const photoFor = (item) => {
+  const topic = (item.title + ' ' + item.category + ' ' + item.slug).toLowerCase();
+  const choices = [
+    [/senior|retirement|assisted|55\+/, 'photo-1511795409834-ef04bbd61622', 'Inviting communal lounge with seating and natural light'],
+    [/student|study|university/, 'photo-1497366754035-f200968a6e72', 'Bright shared workspace with tables and seating'],
+    [/hotel|furnished|corporate|extended.stay|serviced/, 'photo-1616486338812-3dadae4b4ace', 'Contemporary furnished living space'],
+    [/seo|marketing|content|blog|search|analytics/, 'photo-1497366811353-6870744d04b2', 'Modern office interior with collaborative workspaces'],
+    [/amenit|luxury|interior/, 'photo-1600210492486-724fe5c67fb0', 'Stylish apartment living room'],
+    [/neighborhood|location|city/, 'photo-1486406146926-c627a92ad1ab', 'Contemporary urban architecture']
+  ];
+  const selected = choices.find(([pattern]) => pattern.test(topic)) || [null, 'photo-1600607687939-ce8a6c25118c', 'Bright modern residential interior'];
+  return {url: 'https://images.unsplash.com/' + selected[1] + '?auto=format&fit=crop&w=1400&q=80', alt: selected[2]};
+};
+const articlePhoto = (item) => { const p = photoFor(item); return `<figure style="margin:1.5rem 0 2rem"><img src="${escape(p.url)}" alt="${escape(p.alt)}" width="1400" height="788" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px" decoding="async"><figcaption style="font-size:.8rem;margin-top:.4rem">Illustrative stock photography · Unsplash</figcaption></figure>`; };
+
 const samples = await read('content/samples.json');
 const featuredSample = samples.find(({slug}) => slug === 'plano-apartment-search');
 const inquiryForm = 'https://docs.google.com/forms/d/e/1FAIpQLScHRhtAh1fnETZthKK8o7rmBUwgf5GxhB9Ln4hJjWhxFA354g/viewform';
@@ -27,7 +44,7 @@ function page(path, title, description, body, article, error = false) {
   const heading = title + ' | ' + brand;
   const schema = article && JSON.stringify({
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title,
-    description, url, mainEntityOfPage: url, inLanguage: 'en-US',
+    description, url, mainEntityOfPage: url, inLanguage: 'en-US', image: photoFor(article).url,
     author: {'@type':'Organization', name: brand, url: site},
     publisher: {'@type':'Organization', name: brand, url: site},
     ...(article.date ? {datePublished: article.date} : {})
@@ -39,6 +56,7 @@ function page(path, title, description, body, article, error = false) {
 ${preview || error ? '<meta name="robots" content="noindex">' : ''}
 ${error ? '' : `<link rel="canonical" href="${escape(url)}"><meta property="og:url" content="${escape(url)}">`}
 <meta property="og:title" content="${escape(heading)}"><meta property="og:description" content="${escape(description)}"><meta property="og:type" content="${article ? 'article' : 'website'}">
+${article ? `<meta property="og:image" content="${escape(photoFor(article).url)}">` : ''}
 <link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 ${schema ? `<script type="application/ld+json">${schema}</script>` : ''}</head>
 <body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap bar">${logo}<nav aria-label="Main navigation">${navigation}</nav></div></header>
@@ -86,7 +104,7 @@ for (const [items, base, label] of [[articles,'/blog/','Blog'],[samples,'/portfo
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug)) throw new Error('Invalid article slug: '+item.slug);
     const sections = item.sections.map(([heading, ...paragraphs]) => `<section><h2>${escape(heading)}</h2>${paragraphs.map((p) => `<p>${escape(p)}</p>`).join('')}</section>`).join('');
     const related = items.filter(({slug}) => slug !== item.slug).slice(0,2).map(({slug,title}) => `<li><a href="${base}${slug}/">${escape(title)}</a></li>`).join('');
-    page(base+item.slug+'/',item.title,item.description,`<div class="wrap"><article class="prose"><a class="textlink" href="${base}">← Back to ${label.toLowerCase()}</a><header><p class="eyebrow">${base === '/portfolio/' ? 'Writing sample · ' : ''}${escape(item.category)}</p><h1>${escape(item.title)}</h1><p class="lede">${escape(item.description)}</p><p>By ${brand}${item.date ? ` · <time datetime="${escape(item.date)}">${escape(item.date)}</time>` : ''}</p></header>${sections}${related ? `<section><h2>Related reading</h2><ul>${related}</ul></section>` : ''}</article>${cta}</div>`,item);
+    page(base+item.slug+'/',item.title,item.description,`<div class="wrap"><article class="prose"><a class="textlink" href="${base}">← Back to ${label.toLowerCase()}</a><header><p class="eyebrow">${base === '/portfolio/' ? 'Writing sample · ' : ''}${escape(item.category)}</p><h1>${escape(item.title)}</h1><p class="lede">${escape(item.description)}</p><p>By ${brand}${item.date ? ` · <time datetime="${escape(item.date)}">${escape(item.date)}</time>` : ''}</p></header>${articlePhoto(item)}${sections}${related ? `<section><h2>Related reading</h2><ul>${related}</ul></section>` : ''}</article>${cta}</div>`,item);
   }
 }
 page('/404.html','Page unavailable','This page could not be found.',`<div class="wrap">${intro('404','Page unavailable.','Find our articles and writing samples from the homepage.')}${button('Go to homepage','/')}</div>`,null,true);

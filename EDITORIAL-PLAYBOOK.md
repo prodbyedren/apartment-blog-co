@@ -14,3 +14,20 @@ Use existing JSON schema in content/articles, unique lowercase slug, date, title
 
 ## Review
 Review search performance weekly when authorized data is available. Refine topic selection based on relevant impressions, clicks, inquiries where configured, and gaps. Do not equate traffic with sales.
+
+
+## Approved sales positioning (December 4, 2026)
+Use these potential benefits consistently across website, outreach, proposals and editorial content. Tailor examples to the prospect; never assert assured outcomes. Preserve all existing compliance rules.
+
+- Improve opportunities for Google visibility, keyword rankings and organic website traffic.
+- Create more opportunities for direct rental inquiries, apartment tours and reservations.
+- Reduce dependence on third-party apartment listing websites and paid advertising over time.
+- Support leasing, occupancy and revenue goals through targeted content marketing.
+- Reach prospective renters researching relocation, corporate housing and international accommodation, where relevant.
+- Strengthen discovery opportunities across AI-powered and conversational search.
+- Increase brand awareness and build long-term marketing value.
+- Save valuable time for leasing and property management staff.
+
+With authorized access to **Google Search Console and Google Analytics**, we can monitor blog performance and use those insights to guide future content.
+
+Canonical outreach template: [MASTER-OUTREACH-TEMPLATE.md](MASTER-OUTREACH-TEMPLATE.md).

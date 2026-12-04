@@ -14,19 +14,21 @@ const articles = await Promise.all((await readdir('content/articles')).filter((f
 })));
 articles.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.title.localeCompare(b.title));
 
-// Editorial stock photography from Unsplash; images illustrate topics, not specific properties.
+// Allocate distinct editorial photos; never recycle a photo across articles.
+const photoGroups = [["senior|retirement|assisted|55\\+",["1511795409834-ef04bbd61622","1513694203232-719a280e022f","1505691938895-1758d7feb511"]],["student|study|university",["1497366754035-f200968a6e72","1524758631624-e2822e304c36","1498050108023-c5249f4df085"]],["hotel|furnished|corporate|extended.stay|serviced",["1616486338812-3dadae4b4ace","1566073771259-6a8506099945","1564501049412-61c2a3083791","1561501900-3701fa6a0864","1568084680786-a84f91d1153c"]],["neighborhood|location|city",["1486406146926-c627a92ad1ab","1460317442991-0ec209397118","1480714378408-67cf0d13bc1b"]],["amenit|luxury|interior",["1600210492486-724fe5c67fb0","1600210492493-0946911123ea","1600566753086-00f18fb6b3ea","1600607687920-4e2a09cf159d"]],["seo|marketing|content|blog|search|analytics",["1497366811353-6870744d04b2","1460925895917-afdab827c52f","1551288049-bebda4e38f71","1542744173-8e7e53415bb0","1521737711867-e3b97375f902"]],[".*",["1560448204-e02f11c3d0e2","1522708323590-d24dbb6b0267","1502672260266-1c1ef2d93688","1560185007-c5ca9d2c014d","1560185127-6ed189bf02f4","1600607687939-ce8a6c25118c","1600585154340-be6161a56a0c","1484154218962-a197022b5858","1493809842364-78817add7ffb","1505693416388-ac5ce068fe85","1449844908441-8829872d2607","1560518883-ce09059eeffa","1564013799919-ab600027ffc6","1560448075-bb485b067938","1554995207-c18c203602cb","1505693314120-0d443867891c","1522771739844-6a9f6d5f14af"]]];
+const usedPhotos = new Set();
+const assignedPhotos = new WeakMap();
 const photoFor = (item) => {
-  const topic = (item.title + ' ' + item.category + ' ' + item.slug).toLowerCase();
-  const choices = [
-    [/senior|retirement|assisted|55\+/, 'photo-1511795409834-ef04bbd61622', 'Inviting communal lounge with seating and natural light'],
-    [/student|study|university/, 'photo-1497366754035-f200968a6e72', 'Bright shared workspace with tables and seating'],
-    [/hotel|furnished|corporate|extended.stay|serviced/, 'photo-1616486338812-3dadae4b4ace', 'Contemporary furnished living space'],
-    [/seo|marketing|content|blog|search|analytics/, 'photo-1497366811353-6870744d04b2', 'Modern office interior with collaborative workspaces'],
-    [/amenit|luxury|interior/, 'photo-1600210492486-724fe5c67fb0', 'Stylish apartment living room'],
-    [/neighborhood|location|city/, 'photo-1486406146926-c627a92ad1ab', 'Contemporary urban architecture']
-  ];
-  const selected = choices.find(([pattern]) => pattern.test(topic)) || [null, 'photo-1600607687939-ce8a6c25118c', 'Bright modern residential interior'];
-  return {url: 'https://images.unsplash.com/' + selected[1] + '?auto=format&fit=crop&w=1400&q=80', alt: selected[2]};
+  if (assignedPhotos.has(item)) return assignedPhotos.get(item);
+  const topic = item.title + ' ' + item.category + ' ' + item.slug;
+  const preferred = photoGroups.filter(([pattern]) => new RegExp(pattern,'i').test(topic)).flatMap(([,ids])=>ids);
+  const pool = [...preferred,...photoGroups.flatMap(([,ids])=>ids)];
+  const id = item.photoId || pool.find(id=>!usedPhotos.has(id));
+  if (!id || usedPhotos.has(id)) throw new Error('Unique photo required for '+item.slug);
+  usedPhotos.add(id);
+  const photo = {url:'https://images.unsplash.com/photo-'+id+'?auto=format&fit=crop&w=1400&q=80',alt:item.photoAlt || 'Illustrative editorial photograph for '+item.title};
+  assignedPhotos.set(item,photo);
+  return photo;
 };
 const articlePhoto = (item) => { const p = photoFor(item); return `<figure style="margin:1.5rem 0 2rem"><img src="${escape(p.url)}" alt="${escape(p.alt)}" width="1400" height="788" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px" decoding="async"><figcaption style="font-size:.8rem;margin-top:.4rem">Illustrative stock photography · Unsplash</figcaption></figure>`; };
 

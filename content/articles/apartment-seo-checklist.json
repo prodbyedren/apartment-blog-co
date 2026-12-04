@@ -28,6 +28,11 @@
       "Make your first 30 days manageable",
       "In week one, review titles, key links and contact details on the homepage, floor-plan page and tour page. In week two, publish one article based on a question your leasing team hears often. In week three, publish a second article about layouts, touring or a nearby destination. In week four, test the links again and ask leasing staff which article they actually shared.",
       "Track the article URL, publication date, search impressions, organic clicks and visits to the linked property page if you have analytics set up. If a page gets impressions but few clicks, review how closely its title matches the search. If readers land on it but rarely continue, check whether the next step is visible and relevant. Record what you changed so you can review it later."
+    ],
+    [
+      "Use Google Search Console and Google Analytics together",
+      "Google Search Console helps identify search queries, impressions, clicks, click-through rates and average search positions. Google Analytics helps assess article traffic and engagement, plus configured interactions with relevant property pages.",
+      "Apartment Blog Co. can review these signals with authorized access to existing analytics properties and use them to guide future blog topics and improvements."
     ]
   ]
 }

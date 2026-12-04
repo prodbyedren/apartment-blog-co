@@ -1,0 +1,16 @@
+# Apartment Blog Co. editorial playbook
+
+## Daily target
+Publish two original B2B articles daily. Inspect existing articles first; count today's posts and avoid duplicates. Prioritize usefulness over volume.
+
+## Topic selection
+Research ApartmentSEO, REACH by RentCafe, RealPage, Zumper and other relevant competitors; Google search, related questions, autocomplete, Trends when available; industry publications; authorized Search Console and Analytics data when available. Never invent search volume or claim unavailable data was checked. Ask internal buyer questions: what does apartment SEO cost, how does it work, how do we measure it, what should we outsource, what content helps leasing, and how can specialized operators reach relevant searches? Score topics by buyer relevance, search intent, originality, evidence, and fit with services. Rotate traditional, luxury, furnished, serviced, corporate, student accommodation, relocation and other rental markets internationally. Avoid keyword cannibalization; update existing articles when appropriate.
+
+## Editorial and compliance
+Check current official applicable housing and advertising rules. Never mention children, familial status, religion or relationship/marital status in promotional content. Avoid steering, protected-class preferences, unsupported safety/accessibility claims and assured outcomes. Use verified objective facts, original writing, useful examples, credible sources, clear answers, SEO title and description, relevant internal links, and complimentary no-obligation sample CTA. Never use the words promise or guarantee in sales copy. Verify pricing against the live site. Use Bryan Williams attribution where supported by the site. Do not copy competitors.
+
+## Publish and report
+Use existing JSON schema in content/articles, unique lowercase slug, date, title, category, description and sections. Commit to main in this repository; existing Cloudflare Pages build generates blog listing, related links and sitemap. Do not change hosting or use AppDeploy. Verify live article URLs when possible. Report two article titles, links, research rationale, sources, and actual deployment status. Do not delegate routine technical work to the owner. If blocked, disclose accurately.
+
+## Review
+Review search performance weekly when authorized data is available. Refine topic selection based on relevant impressions, clicks, inquiries where configured, and gaps. Do not equate traffic with sales.

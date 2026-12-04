@@ -1,0 +1,65 @@
+# Apartment Blog Co. master outreach template
+
+Use apartmentblogco@gmail.com only. Check sent records and unsubscribe tracker before research or outreach. Verify official business contact, decision-maker and property details; use first name only if verified, otherwise Hello. Check applicable electronic marketing and housing rules before sending; obtain consent where required. Never invent details or use protected-class preferences or references to children, familial status, religion, marital or relationship status in promotional copy. Never assure SEO outcomes. Use US English domestically and appropriate local English internationally. Include all packages, three original branded topics, complimentary sample and both links. Do not send without explicit authorization.
+
+Subject: [Property name] — Complimentary SEO Blog Article
+
+Hello [verified first name],
+
+My name is Bryan Williams, founder of Apartment Blog Co. With **20 years of experience in apartment locating and blogging**, including operating https://www.secondchanceleasingdallas.com/, I specialize in professional SEO blog writing exclusively for the apartment industry.
+
+I was particularly impressed by [verified property-specific details].
+
+I'd love to help [property name] reach more prospective renters through locally focused SEO blog content.
+
+**Potential benefits of professional blogging:**
+
+- Improve opportunities for Google visibility, keyword rankings and organic website traffic.
+- Create more opportunities for direct rental inquiries, apartment tours and reservations.
+- Reduce dependence on third-party apartment listing websites and paid advertising over time.
+- Support leasing, occupancy and revenue goals through targeted content marketing.
+- Reach prospective renters researching relocation, corporate housing and international accommodation, where relevant.
+- Strengthen discovery opportunities across AI-powered and conversational search.
+- Increase brand awareness and build long-term marketing value.
+- Save valuable time for leasing and property management staff.
+
+With authorized access to **Google Search Console and Google Analytics**, we can monitor blog performance and use those insights to guide future content.
+
+**Three personalized blog ideas for [property name]:**
+
+1. [Original title containing property name]
+2. [Original title containing property name]
+3. [Original title containing property name]
+
+**Affordable monthly packages:**
+
+- **Starter — $149/month | 2 articles**
+- **Growth — $249/month | 4 articles**
+- **Authority — $399/month | 8 articles**
+
+No setup fees. No long-term contracts.
+
+[International only: Prices in USD. International card payments are accepted through Square.]
+
+I'd love to write a **complimentary SEO blog article for [property name], with absolutely no obligation.** Simply reply to request your free sample.
+
+Explore our services and portfolio:
+https://apartment-blog-co.pages.dev/
+
+Ready to get started?
+https://apartment-blog-co.pages.dev/get-started/
+
+Best regards,
+
+Bryan Williams  
+Founder | Apartment Blog Co.  
+Professional Blogging. Exclusively for the Apartment Industry.  
+Phone: +1 972-748-3705  
+Email: apartmentblogco@gmail.com  
+5424 Rufe Snow Dr, Ste 304  
+North Richland Hills, TX 76180  
+United States
+
+SEO results vary based on competition, market conditions and website performance.
+
+I found your business contact information on [verified source]. This email is a business solicitation. To stop receiving future emails, simply reply “Unsubscribe.”

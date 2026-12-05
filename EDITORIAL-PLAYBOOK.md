@@ -37,3 +37,6 @@ Canonical outreach template: [MASTER-OUTREACH-TEMPLATE.md](MASTER-OUTREACH-TEMPL
 ## Client article production
 
 Use the completed onboarding questionnaire and approved public property sources. Start paid work after the signed agreement, first payment and separate recurring billing authorization are confirmed. Confirm topics and delivery dates. Each article includes one in-scope revision. Correct material factual errors attributable to our work separately, and obtain documented client approval before publishing. Suspend work immediately after a failed or missed payment. Resume upon payment and mutual confirmation, subject to availability. Describe prices as monthly subscriptions in U.S. dollars with automatic renewal, and link to the [Service & Billing Policy](https://apartment-blog-co.pages.dev/service-billing-policy/) when explaining billing.
+
+## Founding client pricing
+Current writing subscriptions are Starter $149, Growth $249 and Authority $399 USD per month. Planned standard rates are $199, $299 and $449 respectively. Describe the $50 monthly difference as introductory pricing below planned standard rates, not a historical discount. Do not invent an expiration date, availability limit or price-lock term. Keep checkout amounts unchanged.

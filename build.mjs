@@ -64,7 +64,7 @@ function page(path, title, description, body, article, error = false) {
   }).replaceAll('<', '\\u003c');
   const navLink = (href,label,cls='') => `<a href="${href}"${cls ? ' class="'+cls+'"' : ''}${path === href ? ' aria-current="page"' : ''}>${label}</a>`;
   const navGroup = (label,items) => `<details class="nav-group"><summary>${label}</summary><div class="nav-panel">${items.map(([href,text])=>navLink(href,text)).join('')}</div></details>`;
-  const navigation = [navGroup('Services',[['/writing-services/','Blog Writing'],['/managed-blog-websites/','Managed Blog Websites']]),navLink('/industries/','Industries'),navLink('/pricing/','Pricing'),navGroup('Our Work',[['/portfolio/','Portfolio'],['/case-studies/','Case Studies']]),navGroup('Resources',[['/blog/','Blog'],['/faq/','FAQ']]),navLink('/contact/','Contact'),navLink('/get-started/','Get Started','nav-start')].join('');
+  const navigation = [navGroup('Services',[['/writing-services/','Blog Writing'],['/managed-blog-websites/','Managed Blog Websites']]),navLink('/industries/','Industries'),navLink('/pricing/','Pricing'),navGroup('Our Work',[['/portfolio/','Portfolio'],['/case-studies/','Case Studies']]),navGroup('Blog & Resources',[['/blog/','Blog'],['/faq/','FAQ']]),navLink('/contact/','Contact'),navLink('/get-started/','Get Started','nav-start')].join('');
   pages.set(path, `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escape(heading)}</title><meta name="description" content="${escape(description)}">

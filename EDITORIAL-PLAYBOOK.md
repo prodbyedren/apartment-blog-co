@@ -27,7 +27,6 @@ Use these potential benefits consistently across website, outreach, proposals an
 - Encourage resident retention and lease renewals through community updates, local events and lifestyle guides.
 - Increase brand awareness and build long-term marketing value.
 - Reduce dependence on third-party apartment listing websites and paid advertising over time.
-- Support leasing, occupancy and revenue goals through targeted content marketing.
 - Reach prospective renters researching relocation, corporate housing and international accommodation, where relevant.
 - Save valuable time for leasing and property management staff.
 

@@ -33,11 +33,11 @@ With authorized access to **Google Search Console and Google Analytics**, we can
 2. [Original title containing property name]
 3. [Original title containing property name]
 
-**Affordable monthly packages:**
+**Founding client monthly pricing — $50 below planned standard rates:**
 
-- **Starter — $149 USD per month for 2 articles**
-- **Growth — $249 USD per month for 4 articles**
-- **Authority — $399 USD per month for 8 articles**
+- **Starter — $149 USD per month for 2 articles** (planned standard: ~~$199~~)
+- **Growth — $249 USD per month for 4 articles** (planned standard: ~~$299~~)
+- **Authority — $399 USD per month for 8 articles** (planned standard: ~~$449~~)
 
 Monthly subscriptions renew automatically. No setup fees. No long-term contracts. Cancel anytime before the next scheduled renewal to avoid future charges.
 

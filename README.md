@@ -17,3 +17,9 @@ Import this GitHub repository as a Pages project with production branch `main`, 
 Once live, verify `/sitemap.xml` and `/robots.txt` on the production host. Add the production URL as a URL-prefix property in Google Search Console, verify ownership, and submit `sitemap.xml`.
 
 The Contact page links to the published Google Form owned by Apartment Blog Co. Responses are available from the form editor in Google Forms.
+
+## Blog website demonstrations
+
+The three sites under `/demos/` use `demo-sites.mjs`, `demo-sites.css`, and one configuration in `content/demos/` for each property. They show distinct styles for multifamily apartments, furnished stays and Senior Apartment Communities. Each configuration holds its navigation topics, images, editorial articles and sample inquiry content. Unsplash source pages are recorded with each image. Demonstration sites carry a fictional-property notice and a `noindex` directive.
+
+For a client build, start with the closest theme and have the property supply or approve its assets, verified details and categories. Adapt the shared layout to the client’s domain and connect the calls to action to the client’s leasing or booking pages. Replace the demonstration copy, sample inquiry and indexing settings with the approved production versions before launch. Deploy through the client's authorized hosting account within its plan terms.

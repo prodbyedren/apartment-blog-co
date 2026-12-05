@@ -1,0 +1,201 @@
+{
+  "slug": "the-urban-stay",
+  "name": "The Urban Stay",
+  "theme": "urban",
+  "journal": "Notes for Longer Stays",
+  "headline": "Settle into the city.",
+  "description": "Practical guides for furnished stays, serviced apartments and work trips that last longer than a weekend.",
+  "audience": "Furnished and serviced apartments, corporate housing, aparthotels, extended stays, vacation apartments and co-living.",
+  "fontStylesheet": "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700;800&display=swap",
+  "photos": {
+    "hero": {
+      "id": "1723641285881-31d001a0dc4b",
+      "source": "https://unsplash.com/photos/a-kitchen-and-living-room-in-a-one-bedroom-apartment-OqZaRVv3_zE",
+      "alt": "Open kitchen and living area in a one-bedroom apartment with warm wood finishes"
+    },
+    "window": {
+      "id": "1645916540716-42cca809ac9c",
+      "source": "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-large-window-Bf8mZKBXUO4",
+      "alt": "Furnished hotel sitting room looking out across a city through a large window"
+    },
+    "lounge": {
+      "id": "1733431774926-93b6095c4dc6",
+      "source": "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-kitchen-0GLPhSuSDQc",
+      "alt": "Furnished living room with colorful seating beside an open kitchen"
+    }
+  },
+  "topics": {
+    "stays": {
+      "title": "Stay Planning",
+      "description": "Choose dates, compare accommodation terms and prepare for a longer booking."
+    },
+    "arrivals": {
+      "title": "Arrival & City Guides",
+      "description": "Plan an easier arrival, find your first essentials and settle into an unfamiliar neighborhood."
+    },
+    "work-travel": {
+      "title": "Work Travel",
+      "description": "Workspaces, trip logistics and practical questions for business travelers and temporary relocation."
+    }
+  },
+  "action": {
+    "slug": "booking-demo",
+    "label": "Booking inquiry · Demo",
+    "title": "Preview a booking inquiry",
+    "description": "See the handoff from an accommodation article to a direct booking conversation.",
+    "listTitle": "Details a reservation team could confirm",
+    "questions": [
+      "Arrival and departure dates",
+      "Number of guests and layout preference",
+      "Workspace, kitchen or accessibility features to confirm",
+      "Arrival time, extension flexibility and any billing requirements"
+    ],
+    "note": "This fictional booking example collects no information and does not check inventory or reserve a stay."
+  },
+  "articles": [
+    {
+      "slug": "choose-furnished-apartment-for-extended-stay",
+      "topic": "stays",
+      "photo": "hero",
+      "title": "How to choose a furnished apartment for a longer stay",
+      "description": "Compare your total cost, the inclusions you’ll actually use and the rules that matter if your trip dates move.",
+      "sections": [
+        [
+          "Price your exact dates and headcount",
+          "Compare written quotes for the same arrival date, departure date and number of guests. Add mandatory cleaning charges, taxes, parking and any fees for a second occupant. Track refundable deposits separately from lodging costs, since both can affect what you pay upfront.",
+          "Ask which charges are due at booking and which are paid during your stay. If your dates depend on a work project, find out whether shortening or extending the stay changes the rate. Keep each provider’s written answer with the quote."
+        ],
+        [
+          "Compare essentials against your real routine",
+          "Decide how often you’ll cook, wash clothes and work from the apartment. A kitchenette that handles a simple breakfast may be enough for someone with meetings all day. A longer stay with evening meals could call for a full refrigerator, an oven and food storage.",
+          "The Urban Stay demonstration imagines furnished city apartments with separate kitchens and sitting areas. When booking a real stay, ask the provider for the exact appliance list and floor plan type, and confirm whether you’ll use in-unit or shared laundry."
+        ],
+        [
+          "Check the arrival plan and how changes work",
+          "Find out when access instructions arrive, where luggage can be held and how to reach support if transport runs late. Read the written cancellation and extension terms while you have time to compare. If someone else is paying, ask who receives the invoice and when it is issued.",
+          "Use your notes to identify the two or three details that would change your choice. The best fit will be the stay whose costs, setup and booking terms suit the way you’ll live during those dates."
+        ]
+      ]
+    },
+    {
+      "slug": "first-evening-in-furnished-apartment",
+      "topic": "arrivals",
+      "photo": "lounge",
+      "title": "Plan your first evening in a furnished apartment",
+      "description": "Set up access, a simple first meal and a route for essentials before the busy part of the trip begins.",
+      "sections": [
+        [
+          "Save access details before you travel",
+          "Keep the property address, check-in window and support number where you can open them with limited data. Check which entrance your arrival instructions name and where a driver should drop off luggage. Ask about after-hours support while the reservations team is still open.",
+          "Keep access codes in a private place and share them only with people authorized for the stay. If you arrive ahead of the listed check-in time, ask whether there is a luggage option or choose a nearby place to wait."
+        ],
+        [
+          "Make the first meal easy",
+          "Look up the closest grocer and whether it will be open when you arrive. Plan a small first shop with water, breakfast and one low-effort meal. Before buying ingredients, check which pans, utensils and appliances are in the apartment.",
+          "A serviced unit may provide coffee or starter supplies, and the actual list varies by accommodation. Ask what is included for the first evening and what you will need to replenish. Pack a basic snack if you expect to arrive after shops close."
+        ],
+        [
+          "Set out what you need for the next morning",
+          "Put your keys, charger, shoes and any work items by the door. Confirm how laundry and waste collection work and save the nearest practical route to tomorrow’s destination. For an early meeting, check the route once on a map and allow room for local transport delays.",
+          "After a long trip, a usable kitchen, an easy morning and a clear help contact matter more than a perfectly unpacked suitcase. Leave the rest of your organization for a quieter part of the next day."
+        ]
+      ]
+    },
+    {
+      "slug": "furnished-apartment-work-trip-checklist",
+      "topic": "work-travel",
+      "photo": "window",
+      "title": "What to confirm before booking a furnished apartment for work",
+      "description": "Use your meeting schedule, workspace needs and invoicing requirements to compare accommodation for a work trip.",
+      "sections": [
+        [
+          "Define what a workable day looks like",
+          "List the calls, video meetings and tasks you expect to do from the apartment. Ask whether the room shown has a table and chair you can comfortably use for your routine. A sitting room can work for occasional email, while a longer day may call for a larger table and an outlet near where you sit.",
+          "Ask where the workspace faces and how the room is arranged. A separate bedroom or a table away from the kitchen can help when two guests have different schedules."
+        ],
+        [
+          "Ask about connectivity and support",
+          "Confirm whether Wi-Fi is included and ask what guidance the operator can provide about the network and support hours. If your employer requires a managed VPN or specific equipment, check those requirements before leaving. Carry a fallback plan for calls that cannot move, such as an approved coworking space or mobile connection.",
+          "Compare the route to the work site at your actual arrival and departure times. If you will move between two offices, test both journeys on a transit map and note the nearest pickup point."
+        ],
+        [
+          "Settle the paperwork before checkout",
+          "Ask whether the provider can put your organization’s billing details on the booking documentation. Confirm deposits, invoice timing, payment responsibility and how to request an extension. A corporate housing coordinator may have a specific name or address the reservation needs to include.",
+          "Save the written quote and confirmation together. When team plans change, that single reference gives you the stay dates, billing contact and rules you need to discuss the change."
+        ]
+      ]
+    },
+    {
+      "slug": "pack-for-week-in-serviced-apartment",
+      "topic": "stays",
+      "photo": "lounge",
+      "title": "What to pack for a week in a serviced apartment",
+      "description": "Pack for the services your stay includes, with a little extra room for work gear and personal routines.",
+      "sections": [
+        [
+          "Start with the accommodation inventory",
+          "Ask the provider about linen, cookware, laundry supplies and the expected housekeeping schedule. Read the list for the exact unit type, since details can differ between studios, one-bedrooms and shared layouts. A short email can resolve a question about an iron, drying rack or coffee maker.",
+          "Bring what you rely on daily, especially medications, chargers and essential documents. For anything bulky that might already be present, record the accommodation’s answer before packing it."
+        ],
+        [
+          "Use laundry to plan a smaller wardrobe",
+          "If the stay has laundry you can use, pick items that can work across multiple days and plan when you will wash them. Ask whether the unit has a washer and dryer or whether you’ll use a shared room, local service or drying rack. Some operators provide starter supplies, and you can purchase extras locally if needed.",
+          "Set aside a change of clothes and basic toiletries in your day bag if you will arrive before you can unpack. A reusable bag can also separate laundry from work items on the way home."
+        ],
+        [
+          "Keep your weekday setup portable",
+          "Gather charging cables, work credentials and a notebook in one light pouch. Include whatever you need for your first workday and a small list of items to buy after settling in. If the trip includes events, pack the shoes and clothing for those events as a separate group.",
+          "Before leaving, skim the operator’s arrival instructions for reminders about identification, keys or guest access. Taking a quick photo of your packing list makes it easier to adapt for your next longer stay."
+        ]
+      ]
+    },
+    {
+      "slug": "late-arrival-apartment-check-in",
+      "topic": "arrivals",
+      "photo": "window",
+      "title": "How to plan a late arrival at an apartment-style stay",
+      "description": "Confirm access, the address and a support plan for travel that puts you at the property after staffed hours.",
+      "sections": [
+        [
+          "Tell the host when you expect to reach the building",
+          "Share your estimated arrival time at the property and provide an update if it changes. Ask whether your selected stay offers after-hours check-in and how the host will send the steps. Check whether the property requests any identification or registration in advance through its official process.",
+          "If several buildings share a street address, ask which entrance to use and whether there is a separate place for taxis or rideshare pickups. Confirm where you can stop briefly to unload bags."
+        ],
+        [
+          "Prepare the details you may need offline",
+          "Save the written arrival instructions, the property name, the correct number and the contact details for support. Keep any entry credentials private. Plan where you can wait comfortably if you arrive before access becomes available.",
+          "If you’re traveling with someone else, agree who will handle directions and who will contact the host if transport is delayed. This makes it easier to share accurate updates and avoid sending multiple messages."
+        ],
+        [
+          "Plan for your first morning too",
+          "Work out how you’ll get breakfast and reach the first appointment. If the unit has a kitchen, ask what starter supplies are included and where you can pick up what you still need. Locate the building’s posted instructions once you arrive.",
+          "Read the access steps again before the last leg of travel. An early question about the entrance or support hours is easier to resolve while you still have time to adjust your plans."
+        ]
+      ]
+    },
+    {
+      "slug": "corporate-housing-relocation-questions",
+      "topic": "work-travel",
+      "photo": "hero",
+      "title": "Temporary housing questions for a relocation stay",
+      "description": "Plan for an uncertain move date, shared expenses and the weekly routines your temporary home needs to support.",
+      "sections": [
+        [
+          "Start with the dates you can confirm",
+          "Write down the first night you need, your current target move date and how much flexibility your schedule may require. Ask whether extensions depend on availability and how much notice the provider needs. Find out which costs apply to an earlier departure and request the answer in writing.",
+          "If your employer is helping with the stay, clarify who can approve extra nights, parking and deposits. Share the quote with that person before booking so the answer is available when plans change."
+        ],
+        [
+          "Think beyond the first night",
+          "Walk through a full week in your head. Is there a place to store suitcases, enough room to cook, a way to do laundry and a convenient route to your regular destinations? If another person will work or study from the apartment, confirm how much space you’ll each have during the day.",
+          "If a pet will travel with you, ask about the approved pet arrangements for the specific unit. Confirm any costs and what outdoor access looks like around the building."
+        ],
+        [
+          "Keep a single reference for the move",
+          "Save your booking terms, the check-in instructions, the date for reviewing an extension and the reservation contact in one place. Keep a list of open questions separate so nothing important is buried between message threads.",
+          "Once you’re settled, set a reminder to review progress ahead of the extension deadline. That gives you more time to adjust the temporary stay as your permanent housing plans become firm."
+        ]
+      ]
+    }
+  ]
+}

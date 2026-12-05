@@ -1,0 +1,206 @@
+{
+  "slug": "the-willow-residences",
+  "name": "The Willow Residences",
+  "theme": "willow",
+  "journal": "The Willow Journal",
+  "headline": "Make yourself at home.",
+  "description": "A journal for modern apartment living, with practical guides to touring, settling in and getting to know your community.",
+  "audience": "Traditional and luxury apartments, build-to-rent communities, new lease-ups and multifamily portfolios.",
+  "fontStylesheet": "https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=DM+Sans:wght@400;500;700&display=swap",
+  "photos": {
+    "hero": {
+      "id": "1758193431351-68538bf55ec3",
+      "source": "https://unsplash.com/photos/modern-apartment-building-with-balconies-and-greenery-B9OMpxCdrlc",
+      "alt": "Contemporary residential building with glass balconies and greenery around the entrance"
+    },
+    "courtyard": {
+      "id": "1776972217149-600db14460fd",
+      "source": "https://unsplash.com/photos/modern-apartment-building-with-green-courtyard-and-blue-sky-usJ4r9YNcp0",
+      "alt": "Green residential courtyard framed by contemporary apartment buildings beneath a blue sky"
+    },
+    "interior": {
+      "id": "1723640582886-e17412c91319",
+      "source": "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-fire-place-Ll_qggKYRYA",
+      "alt": "Furnished open-plan apartment with a gray sofa, wood floors and a white kitchen"
+    },
+    "balconies": {
+      "id": "1747909020005-6dc48e78a4dd",
+      "source": "https://unsplash.com/photos/modern-apartment-building-with-balconies-E_fB9DIjLu4",
+      "alt": "Four-story apartment building with balconies and stone cladding at street level"
+    }
+  },
+  "topics": {
+    "apartment-living": {
+      "title": "Apartment Living",
+      "description": "Practical ways to choose a layout, organize a home and make a small space work for your day."
+    },
+    "community-life": {
+      "title": "Community Life",
+      "description": "Guides to shared spaces, neighborhood routines and the details that make a place feel familiar."
+    },
+    "leasing-guides": {
+      "title": "Leasing Guides",
+      "description": "Prepare for apartment tours, compare details and organize your first days in a new home."
+    }
+  },
+  "action": {
+    "slug": "tour-demo",
+    "label": "Tour inquiry · Demo",
+    "title": "Preview a tour inquiry",
+    "description": "See how a property journal can guide interested readers from an article to a leasing conversation.",
+    "listTitle": "Information a leasing team could request",
+    "questions": [
+      "Preferred tour dates and times",
+      "Move-in timeframe and desired lease length",
+      "Preferred layout and any features to verify on the tour",
+      "The best way to follow up after the visit"
+    ],
+    "note": "This fictional tour example displays the questions a real leasing form could ask. It collects no information and creates no booking."
+  },
+  "articles": [
+    {
+      "slug": "apartment-tour-checklist",
+      "topic": "leasing-guides",
+      "photo": "balconies",
+      "title": "What to look for on your apartment tour",
+      "description": "Walk the routes you’ll use every day and take home a clear set of notes for comparing apartments.",
+      "sections": [
+        [
+          "Start at the entrance you would use",
+          "Picture an ordinary evening arrival. Walk from the parking space, drop-off area or sidewalk to the building entrance. Notice where guests wait and where you might pause with groceries. A tour route can be different from the route you would take with a delivery, so ask the leasing representative to show both.",
+          "The Willow journal uses a courtyard-style property as its example. An entrance facing the courtyard might sit close to shared seating, while a street-facing entrance might put the mailroom on your way upstairs. Think about which route fits your routine."
+        ],
+        [
+          "Measure the parts of the floor plan that matter",
+          "Take the measurements of your biggest furniture pieces and the height of anything you plan to put under a window. Check door swings, the distance between the kitchen counters and the route to the bedroom. Note where natural light comes from and which walls have electrical outlets.",
+          "If the property shows a model, ask which details match the specific home you are considering. View, lighting, entry placement and finishes can vary even across homes with the same layout."
+        ],
+        [
+          "Leave with a comparison you can actually use",
+          "Record the home number, available move-in date, quoted rent, recurring charges and one-time charges. Ask how the property handles packages, maintenance and parking. Put open questions in one place so you can follow up with a single email.",
+          "After each tour, write down your two strongest positives and the question that would change your decision. When you review your notes later, this gives you a more reliable comparison than whatever detail happened to stand out in the model."
+        ]
+      ]
+    },
+    {
+      "slug": "one-bedroom-layout-work-for-you",
+      "topic": "apartment-living",
+      "photo": "interior",
+      "title": "Make a one-bedroom layout work for your routine",
+      "description": "Use a few furniture measurements and an ordinary day to picture how a one-bedroom apartment would feel.",
+      "sections": [
+        [
+          "Map a weekday before you map furniture",
+          "Think through breakfast, getting ready, coming home and tidying up. List the belongings involved in each part of the day. Someone who takes calls from home may need a quiet desk location. A person who cycles to work may get more everyday value from entry storage or a quick route to the outdoors.",
+          "Mark two places to drop bags and keys before choosing where the couch will go. An entry that works well on a weekday does more for the whole home than a perfectly arranged room that is hard to move through."
+        ],
+        [
+          "Check access around the largest pieces",
+          "Write down the dimensions of your bed, sofa, table and desk. Start your sketch with those measurements and draw the swing of the entry, closet and bathroom doors. Keep a route between the entrance, kitchen and bedroom you can walk comfortably while carrying a box or laundry basket.",
+          "At a Willow-style open-plan apartment, use the sofa to suggest where the sitting area begins, and leave the kitchen route open behind it. A lamp and a rug can define that area while letting you move pieces later."
+        ],
+        [
+          "Let storage follow how often you use things",
+          "Keep current-season shoes and everyday kitchen items in the easiest spaces to reach. Store holiday pieces, luggage and spare linens together in a labeled bin or closet shelf. If you are short on storage, choose what can live in a single multi-use piece before adding furniture.",
+          "On a tour, take a photo of the entry and any closets with permission. Use those photos at home to test your sketch and make a short list of measurements to confirm."
+        ]
+      ]
+    },
+    {
+      "slug": "shared-courtyard-apartment-living",
+      "topic": "community-life",
+      "photo": "courtyard",
+      "title": "A week of small ways to use a shared courtyard",
+      "description": "Plan quiet breaks, casual conversations and changes of scenery around the shared outdoor space at your apartment.",
+      "sections": [
+        [
+          "Make one regular stop outdoors",
+          "Match a courtyard visit to something already in your routine. Try a morning coffee, a short call, reading a chapter after work or stepping out after dinner. Starting with a few minutes makes it easy to see which seat, route and time of day you like.",
+          "In the layout imagined for The Willow Residences, benches near the planted walkway feel different from seating closer to the building entrance. Look at where shade falls and which paths are busiest before bringing a laptop or book."
+        ],
+        [
+          "Make room for other residents",
+          "A shared table works best when the setup is easy to move. Bring what you can carry back in one trip and leave extra chairs free for people who arrive later. Ask the office about posted hours and reservation rules if you plan to bring guests or celebrate an occasion.",
+          "Courtesy is especially useful in a courtyard surrounded by homes. Headphones help with calls, and keeping bags out of walkways makes the space easier for everyone to use."
+        ],
+        [
+          "Use the courtyard as part of your tour",
+          "Walk through at the time you expect to be home. Ask which entrances connect to the space, whether seating is weatherproof and how landscaping is maintained. If you plan to sit outside regularly, check the path with the same bag or mobility aid you ordinarily carry.",
+          "Notice how close the space is to your proposed home. A familiar route and a comfortable spot make a shared amenity much more likely to become part of your week."
+        ]
+      ]
+    },
+    {
+      "slug": "first-48-hours-apartment-move-in",
+      "topic": "leasing-guides",
+      "photo": "balconies",
+      "title": "A move-in plan for the first 48 hours",
+      "description": "Organize move-in around access, a first-night kit and a short list of tasks for the morning after.",
+      "sections": [
+        [
+          "Confirm the move-in route before moving day",
+          "Ask the office where movers can stop and which entrance they should use. Confirm any elevator window, loading instructions and the process for collecting keys. Save the contact number and address in a place you can open when your hands are full.",
+          "Write one clear note for anyone helping you. It can include the arrival time, entrance, floor and the name of the person meeting them. When a residential building has several doors, a simple photo of the right entrance can save repeated calls."
+        ],
+        [
+          "Pack one container for that first evening",
+          "Set aside bedding, a charger, water, a towel, hand soap and the basic supplies you want immediately. If you have a pet, add food, a water bowl and familiar bedding. Keep medications, keys and personal documents with you in a small bag.",
+          "Before unpacking, walk the rooms with your move-in checklist and document any issues through the procedure your leasing team provides. Then get the bed and bathroom ready. The rest of the boxes can wait while you have a workable first evening."
+        ],
+        [
+          "Use the second morning for routines",
+          "Find the mailroom, package area, parking route and trash location. Test your access with the keys or app your team provided and add service contacts to your phone. A second walk around the site in daylight often reveals the simplest route for normal errands.",
+          "Unpack by task. Set up a place to make breakfast, a place to charge devices and a corner for things that are still waiting for an assigned spot. Arrange the remaining rooms as you learn how you actually use them."
+        ]
+      ]
+    },
+    {
+      "slug": "work-from-home-apartment-corner",
+      "topic": "apartment-living",
+      "photo": "interior",
+      "title": "Build a work-from-home corner you can put away",
+      "description": "Choose a desk location, test lighting and set up a simple end-of-day reset in your apartment.",
+      "sections": [
+        [
+          "Choose your spot by time of day",
+          "Sit where you might work at the start and end of your normal workday. Watch where sunlight falls and check how the room sounds with windows open or closed. A spot by the window can be appealing for reading. For video calls, a desk facing indirect daylight may make the background easier to manage.",
+          "Check how your usual devices connect from that spot. An outlet within reach and an unobstructed walking route make it easier to set up a work area inside a living room without creating a daily obstacle."
+        ],
+        [
+          "Plan for the work you do most often",
+          "Measure the space needed for a laptop, monitor and notebook. If you write by hand, leave room on your dominant side. Position the chair where you can move it freely and check that the monitor height feels comfortable for your regular tasks.",
+          "In a Willow-style layout with an open kitchen and lounge, a slim console can hold equipment and leave the dining table available. A clipboard or file box works well when you want a place to quickly collect documents."
+        ],
+        [
+          "Give your workday an ending",
+          "Assign a shelf, tray or bag to devices that move between the office and home. At the end of the day, wind the charger, put your notes away and clear the chair. This small reset helps one room serve different uses over a week.",
+          "When comparing homes, check desk dimensions, nearby outlets and the direction of the light. Ask to see the actual layout available when possible, since a model may place windows or outlets differently."
+        ]
+      ]
+    },
+    {
+      "slug": "apartment-neighborhood-walk",
+      "topic": "community-life",
+      "photo": "hero",
+      "title": "Take a neighborhood walk before choosing an apartment",
+      "description": "Put everyday errands, transit and evening arrivals into a short walk you can repeat at each property.",
+      "sections": [
+        [
+          "Pick one everyday errand",
+          "Start at the door you would actually use and walk toward one destination you expect to visit weekly. A grocery stop, transit platform or coffee shop makes a better reference point than a long list of pins on a map. Note crossings, hills, lighting and where the sidewalk changes.",
+          "If your schedule allows, repeat the walk at a time when you will be coming home. Routes feel different in midday, when businesses close and after a rain. Your own experience is the most practical information to carry into a leasing conversation."
+        ],
+        [
+          "Follow the way you like to get around",
+          "Check whether you can make the trip with a bag, stroller, bicycle or mobility aid if you use one. If a route crosses a major road, try the next crossing and compare where it leaves you. Read any transit stop notices and verify schedules through the transit provider.",
+          "For visits to a new Willow-style property, look at the route between the street and the lobby as well. Coverage over the entrance, a place to wait for pickup and clear directions for guests can make ordinary arrivals simpler."
+        ],
+        [
+          "Write two observations and one question",
+          "Make the notes concrete. You might record that a grocery bag is easy to carry home along the quieter sidewalk or that your preferred bus stop is across a wide intersection. Save one question about bike storage, guest access or where you can leave a package.",
+          "Use the same short test for the next property. When you compare notes, think about the trips you make most often and which route you felt comfortable taking at your usual time of day."
+        ]
+      ]
+    }
+  ]
+}

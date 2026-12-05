@@ -1,0 +1,206 @@
+{
+  "slug": "the-oakwood-collection",
+  "name": "The Oakwood Collection",
+  "theme": "oakwood",
+  "journal": "At Home at Oakwood",
+  "headline": "A home that fits this chapter.",
+  "description": "An independent living journal with thoughtful guides to home layouts, community visits and everyday routines.",
+  "audience": "Senior Apartment Communities, independent senior living and retirement communities.",
+  "fontStylesheet": "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&family=DM+Serif+Text&display=swap",
+  "photos": {
+    "hero": {
+      "id": "1774199616762-31d947dc7d35",
+      "source": "https://unsplash.com/photos/modern-living-room-with-large-windows-overlooking-garden-BOYGjCdPx9o",
+      "alt": "Contemporary sitting room with a large window looking onto a garden"
+    },
+    "armchair": {
+      "id": "1724775255163-b0f5f5241642",
+      "source": "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-large-window-KjkZqlBayFc",
+      "alt": "Sunlit living room with beige chairs and a wood coffee table beside large windows"
+    },
+    "lounge": {
+      "id": "1721932423849-e9033192b190",
+      "source": "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-large-windows-7pvC_d2iXSE",
+      "alt": "Bright sitting room with two large windows, plants and comfortable seating"
+    },
+    "home": {
+      "id": "1634547476021-c1155c01616c",
+      "source": "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-large-window-ctyssSFmXmU",
+      "alt": "Warmly furnished living room with a large window and seating arranged for conversation"
+    }
+  },
+  "topics": {
+    "community-visits": {
+      "title": "Community Visits",
+      "description": "Take a closer look at the apartments, routes and shared rooms you would use day to day."
+    },
+    "making-a-home": {
+      "title": "Making a Home",
+      "description": "Plan a move, arrange a comfortable living space and bring the belongings you enjoy using."
+    },
+    "everyday-life": {
+      "title": "Everyday Life",
+      "description": "Get to know shared spaces, local errands and opportunities to spend time with neighbors at your own pace."
+    }
+  },
+  "action": {
+    "slug": "visit-demo",
+    "label": "Visit inquiry · Demo",
+    "title": "Preview a community visit inquiry",
+    "description": "See how a Senior Apartment Community journal can help readers prepare to speak with the property team.",
+    "listTitle": "Topics a community team could discuss",
+    "questions": [
+      "A convenient day and time to visit",
+      "Which rooms or apartment layouts to see",
+      "Features or route details to confirm during the visit",
+      "Whether a friend or family member will join the visit"
+    ],
+    "note": "This fictional visit example collects no information and creates no appointment."
+  },
+  "articles": [
+    {
+      "slug": "senior-apartment-community-tour-questions",
+      "topic": "community-visits",
+      "photo": "armchair",
+      "title": "Questions to bring on a Senior Apartment Community tour",
+      "description": "Plan a visit around the rooms, daily routes and services that matter to you.",
+      "sections": [
+        [
+          "Choose two routes you would take each day",
+          "Begin where you expect to arrive and follow the route to the apartment. Observe door operation, lighting, floor surfaces, landmarks and places you can pause along the way. If you use a mobility aid, take the route as you would during a normal week and ask to try any relevant entrances.",
+          "Continue to one shared room or outdoor space you would use regularly. See how easily you can orient yourself along the way, and ask which areas stay open at the times you normally prefer."
+        ],
+        [
+          "Look closely at the apartment itself",
+          "Bring a short list of your priorities, such as a particular kitchen reach, door arrangement or place for a favorite chair. Ask whether the specific home is available to view, and verify dimensions and features if you only see a model. Take pictures with permission so you can review the layout afterward.",
+          "At a fictional Oakwood-style property, a bright lounge may be a central stop on a tour. Spend enough time in the apartment to picture ordinary moments such as putting away groceries and getting ready to leave."
+        ],
+        [
+          "Write down which services are included",
+          "Request the written rent, recurring charges, optional fees and the process for contacting maintenance. Ask who to call with questions after the visit. If a shared service or activity matters to you, ask when it is available and whether it has any separate costs.",
+          "A second visit can help if you want to see the community at a different time of day. Take someone you trust if that would make the visit more comfortable, and keep the final decision focused on your priorities."
+        ]
+      ]
+    },
+    {
+      "slug": "plan-a-downsize-with-a-floor-plan",
+      "topic": "making-a-home",
+      "photo": "home",
+      "title": "Start your downsizing plan with a floor plan",
+      "description": "Give favorite furniture and belongings first consideration while planning clear routes through a smaller home.",
+      "sections": [
+        [
+          "Measure what you use and enjoy most",
+          "Choose the pieces that shape your everyday life, such as a bed, favorite chair, smaller dining table or desk. Measure them and record which parts can be disassembled. Ask for the apartment’s measurements and confirm the exact layout before making final decisions.",
+          "Start a sketch with the entry, bedroom and kitchen routes. Place the essential furniture on the sketch before planning shelves or decorative pieces. Consider where you’ll want to sit and which direction you prefer to face when reading, working or visiting."
+        ],
+        [
+          "Sort by where things will live",
+          "Decide where everyday items will go in the new home. A few accessible shelves can hold the dishes and supplies you reach for most often. Labeled containers can group occasional items, so you can find them without moving several stacks.",
+          "Give time to belongings with stories attached. You might keep a selected set, offer a piece to someone who wants it or take a photograph. Make these decisions in short sessions to avoid trying to resolve the whole home in one afternoon."
+        ],
+        [
+          "Set aside the items you’ll want immediately",
+          "Pack bedding, personal essentials, basic kitchen supplies and important paperwork as one group. Label a box for the things that will make the new home feel familiar on the first night. Use another bag for what you want to keep with you during the move.",
+          "After you arrive, try the layout for a few days. A small move of a chair or lamp can improve how the rooms work once you see which paths and seats you use most."
+        ]
+      ]
+    },
+    {
+      "slug": "shared-spaces-independent-living",
+      "topic": "everyday-life",
+      "photo": "lounge",
+      "title": "Get to know shared spaces at your own pace",
+      "description": "Explore seating, quiet areas and community activities in a way that fits your preferences.",
+      "sections": [
+        [
+          "Find a space you’d use on an ordinary day",
+          "Walk through the sitting rooms, outdoor seating and reading spaces. Think about light, noise, the amount of room around chairs and how far you would travel with a drink or book. Look for places where you can settle comfortably for a short visit.",
+          "At the fictional Oakwood Collection, the journal shows how a community might introduce a lounge and garden-facing seating. On a real visit, learn whether the rooms you like are open most days and how residents can use them."
+        ],
+        [
+          "Choose an easy first visit",
+          "Pick one activity or short stop that sounds appealing. You could look at the calendar, ask how reservations work or spend a few minutes in a shared room after an appointment. Bring a friend if that feels right for you.",
+          "Ask whether activities are hosted by the community, organized by residents or offered by an outside group. Confirm which ones are included, how often they happen and whether you can try one before deciding to make it part of your routine."
+        ],
+        [
+          "Give your preferences room to change",
+          "Some people enjoy seeing familiar faces at a regular gathering. Others prefer a flexible routine with coffee or a quiet seat close by. You can use a shared space in whatever way fits its posted guidelines and your own interests.",
+          "Make a short note about what made a visit easy, from a comfortable chair to a simple route back home. That note can help you pick which space to try again as you get to know the community."
+        ]
+      ]
+    },
+    {
+      "slug": "check-apartment-features-before-moving",
+      "topic": "community-visits",
+      "photo": "hero",
+      "title": "How to check an apartment’s everyday features before moving",
+      "description": "Verify the physical details that matter to you, from the front door and lighting to storage and bathroom layout.",
+      "sections": [
+        [
+          "Start with the features you already use",
+          "Think about what makes your current home easy to use. You might value a certain kind of handle, a light switch near the entrance or a place to sit while taking off shoes. Bring your list to the visit and ask to see how those features work in the exact apartment.",
+          "Look at routes with your usual belongings and equipment in mind. If you have specific measurements for a doorway, route or turning area, bring them and verify the spaces you need directly with the property team."
+        ],
+        [
+          "Check the rooms in the order you use them",
+          "Begin at the entrance and visit the kitchen, bathroom, storage and bedroom as you might on a regular evening. Notice where you can put everyday items within reach and which light controls you can access easily. Ask about the difference between permanent fixtures and things the property can discuss changing.",
+          "Make a list of questions about features you still need confirmed. If an accommodation or a different layout would help, ask whom to contact and what information the community needs to review your request."
+        ],
+        [
+          "Get the relevant details in writing",
+          "Ask for an apartment number, floor plan and a written summary of the features discussed. Compare your notes with the final offering and the routes shown on the tour. If an item affects your decision, verify it before making arrangements for the move.",
+          "If you visit several properties, use the same list at each one. Fewer notes with exact details can be more useful than a lot of general impressions gathered across several visits."
+        ]
+      ]
+    },
+    {
+      "slug": "set-up-comfortable-reading-corner",
+      "topic": "making-a-home",
+      "photo": "armchair",
+      "title": "Make a comfortable reading corner in a new apartment",
+      "description": "Use a favorite chair, good lighting and a clear route to create a spot you will enjoy using every day.",
+      "sections": [
+        [
+          "Start with the chair and the route",
+          "Choose a chair you enjoy spending time in and see how it fits near a window or lamp. Leave enough space to approach it comfortably and check that the route from the room entrance stays clear. Keep the area easy to adjust until you find a position that works throughout the day.",
+          "Note where light lands in the morning and afternoon. A seat that feels ideal at midday might get direct sun at the time you usually read. Curtains or a slight turn of the chair can give you options."
+        ],
+        [
+          "Give each familiar item a place",
+          "Put a small table or shelf within comfortable reach for a book, water and reading glasses. Choose lighting that works for the material you read and that you can turn on when seated if you prefer. Arrange cords so they follow the edge of the room and leave routes open.",
+          "If space is tight, use a basket for current books and keep the rest in another part of the apartment. Having a few items close by makes the corner easier to enjoy and simpler to reset."
+        ],
+        [
+          "Let the corner change with your routine",
+          "Try it for a week before buying more furniture. You may find the same chair works for a phone call, a knitting project or the first cup of coffee. Keep enough clear space around it for whatever you normally do there.",
+          "If you are still touring, note where a favorite chair and lamp could fit in each home. A floor plan starts to feel more real when you can picture one ordinary activity in a specific spot."
+        ]
+      ]
+    },
+    {
+      "slug": "plan-weekly-errands-from-new-apartment",
+      "topic": "everyday-life",
+      "photo": "lounge",
+      "title": "Make a short plan for weekly errands from a new apartment",
+      "description": "Map the places you visit regularly and try the routes before organizing your new routine.",
+      "sections": [
+        [
+          "List your three most frequent destinations",
+          "Pick the shops, appointments or places you visit in a typical week. Start with one trip that matters to you, such as groceries or a regular class. Find the route you would normally take and note which parts you would walk, drive or reach another way.",
+          "Ask the property team about the location of the entrance, pickup spots and any services they can confirm. For public transportation, check the current route and schedule with the operator."
+        ],
+        [
+          "Try the outing when you would usually make it",
+          "Use the same bag, walking route or parking approach you expect to use. Notice where you can rest and whether there is a reasonable option if the weather changes. If someone sometimes drives you, check a convenient place to meet at the property and at your destination.",
+          "Compare the full trip, including the distance from the front door to the pickup location or car. A trip that looks short on a map can feel different once you see the turns, crossings and entrances in person."
+        ],
+        [
+          "Keep the plan simple enough to change",
+          "Write down one regular route and a second option for days when you’d rather change plans. Put addresses and phone numbers in a place you can easily find. Check which errands can be combined, and keep flexibility for the ones you enjoy doing separately.",
+          "Give yourself time to find the rhythm that suits you. A short plan leaves room to change your grocery day, choose a different route or spend more time in a place you enjoy."
+        ]
+      ]
+    }
+  ]
+}

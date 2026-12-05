@@ -150,6 +150,7 @@ async function save(path, data) {
 for (const [path, markup] of pages) await save(path === '/404.html' ? '404.html' : path.slice(1)+'index.html',markup);
 for (const file of ['style.css','favicon.svg']) await copyFile(file,join(output,file));
 await save(agreementPath.slice(1), await readFile(agreementPath.slice(1)));
+await save('googled46200802941f5e0.html', 'google-site-verification: googled46200802941f5e0.html');
 const redirects = [...routes.map(([path]) => path), policyPath].map((path) => [path.slice(0,-1),path]);
 redirects.push(...articles.map(({slug}) => ['/'+slug,'/blog/'+slug+'/']));
 await save('_redirects', redirects.map(([from,to]) => `${from}.html ${to} 301\n${from} ${to} 301`).join('\n')+'\n');

@@ -59,7 +59,8 @@ function page(path, title, description, body, article, error = false) {
     description, url, mainEntityOfPage: url, inLanguage: 'en-US', image: photoFor(article).url,
     author: {'@type':'Organization', name: brand, url: site},
     publisher: {'@type':'Organization', name: brand, url: site},
-    ...(article.date ? {datePublished: article.date} : {})
+    ...(article.date ? {datePublished: article.date} : {}),
+    ...(article.updated ? {dateModified: article.updated} : {})
   }).replaceAll('<', '\\u003c');
   const navLink = (href,label,cls='') => `<a href="${href}"${cls ? ' class="'+cls+'"' : ''}${path === href ? ' aria-current="page"' : ''}>${label}</a>`;
   const navGroup = (label,items) => `<details class="nav-group"><summary>${label}</summary><div class="nav-panel">${items.map(([href,text])=>navLink(href,text)).join('')}</div></details>`;
@@ -148,9 +149,27 @@ page(policyPath, 'Service and billing policy', 'Billing, cancellation, refund an
 for (const [items, base, label] of [[articles,'/blog/','Blog'],[samples,'/portfolio/','Portfolio']]) {
   for (const item of items) {
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug)) throw new Error('Invalid article slug: '+item.slug);
-    const sections = item.sections.map(([heading, ...paragraphs]) => `<section><h2>${escape(heading)}</h2>${paragraphs.map((p) => `<p>${escape(p)}</p>`).join('')}</section>`).join('');
+    const sections = item.sections.map(([heading, ...blocks]) => {
+      const content = blocks.map((block) => Array.isArray(block)
+        ? `<ul>${block.map((line) => `<li>${escape(line)}</li>`).join('')}</ul>`
+        : `<p>${escape(block)}</p>`).join('');
+      return `<section><h2>${escape(heading)}</h2>${content}</section>`;
+    }).join('');
+    const faq = item.faq?.length
+      ? `<section><h2>Frequently asked questions</h2>${item.faq.map(([question, answer]) => `<h3>${escape(question)}</h3><p>${escape(answer)}</p>`).join('')}</section>`
+      : '';
+    const sources = item.sources?.length
+      ? `<section><h2>Local and market sources</h2><ul>${item.sources.map(([text, href]) => {
+          const url = new URL(href);
+          if (url.protocol !== 'https:') throw new Error('Article sources must use HTTPS: '+item.slug);
+          return `<li><a href="${escape(url.href)}">${escape(text)}</a></li>`;
+        }).join('')}</ul></section>`
+      : '';
+    const time = item.updated
+      ? ` · Updated <time datetime="${escape(item.updated)}">${new Intl.DateTimeFormat('en-US', {dateStyle: 'long', timeZone: 'UTC'}).format(new Date(item.updated))}</time>`
+      : item.date ? ` · <time datetime="${escape(item.date)}">${escape(item.date)}</time>` : '';
     const related = items.filter(({slug}) => slug !== item.slug).slice(0,2).map(({slug,title}) => `<li><a href="${base}${slug}/">${escape(title)}</a></li>`).join('');
-    page(base+item.slug+'/',item.title,item.description,`<div class="wrap"><article class="prose"><a class="textlink" href="${base}">← Back to ${label.toLowerCase()}</a><header><p class="eyebrow">${base === '/portfolio/' ? 'Writing sample · ' : ''}${escape(item.category)}</p><h1>${escape(item.title)}</h1><p class="lede">${escape(item.description)}</p><p>By ${brand}${item.date ? ` · <time datetime="${escape(item.date)}">${escape(item.date)}</time>` : ''}</p></header>${articlePhoto(item)}${sections}${item.slug === 'reduce-apartment-listing-website-dependence' ? '<section><h2>Explore our work and services</h2><p><a href="/case-studies/">Search performance case study</a> · <a href="/pricing/">Monthly blogging packages</a> · <a href="/contact/">Request a complimentary article</a></p></section>' : ''}${related ? `<section><h2>Related reading</h2><ul>${related}</ul></section>` : ''}</article>${cta}</div>`,item);
+    page(base+item.slug+'/',item.title,item.description,`<div class="wrap"><article class="prose"><a class="textlink" href="${base}">← Back to ${label.toLowerCase()}</a><header><p class="eyebrow">${base === '/portfolio/' ? 'Writing sample · ' : ''}${escape(item.category)}</p><h1>${escape(item.title)}</h1><p class="lede">${escape(item.description)}</p><p>By ${brand}${time}</p></header>${articlePhoto(item)}${sections}${faq}${sources}${item.slug === 'reduce-apartment-listing-website-dependence' ? '<section><h2>Explore our work and services</h2><p><a href="/case-studies/">Search performance case study</a> · <a href="/pricing/">Monthly blogging packages</a> · <a href="/contact/">Request a complimentary article</a></p></section>' : ''}${related ? `<section><h2>Related reading</h2><ul>${related}</ul></section>` : ''}</article>${cta}</div>`,item);
   }
 }
 page('/404.html','Page unavailable','This page could not be found.',`<div class="wrap">${intro('404','Page unavailable.','Find our articles and writing samples from the homepage.')}${button('Go to homepage','/')}</div>`,null,true);

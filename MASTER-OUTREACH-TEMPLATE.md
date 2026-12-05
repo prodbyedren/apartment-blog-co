@@ -22,7 +22,6 @@ I'd love to help [property name] reach more prospective renters through locally 
 - Encourage resident retention and lease renewals through community updates, local events and lifestyle guides.
 - Increase brand awareness and build long-term marketing value.
 - Reduce dependence on third-party apartment listing websites and paid advertising over time.
-- Support leasing, occupancy and revenue goals through targeted content marketing.
 - Reach prospective renters researching relocation, corporate housing and international accommodation, where relevant.
 - Save valuable time for leasing and property management staff.
 

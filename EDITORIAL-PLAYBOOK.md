@@ -31,3 +31,7 @@ Use these potential benefits consistently across website, outreach, proposals an
 With authorized access to **Google Search Console and Google Analytics**, we can monitor blog performance and use those insights to guide future content.
 
 Canonical outreach template: [MASTER-OUTREACH-TEMPLATE.md](MASTER-OUTREACH-TEMPLATE.md).
+
+## Client article production
+
+Use the completed onboarding questionnaire and approved public property sources. Start paid work after the signed agreement, first payment and separate recurring billing authorization are confirmed. Confirm topics and delivery dates. Each article includes one in-scope revision. Correct material factual errors attributable to our work separately, and obtain documented client approval before publishing. Suspend work immediately after a failed or missed payment. Resume upon payment and mutual confirmation, subject to availability. Describe prices as monthly subscriptions in U.S. dollars with automatic renewal, and link to the [Service & Billing Policy](https://apartment-blog-co.pages.dev/service-billing-policy/) when explaining billing.

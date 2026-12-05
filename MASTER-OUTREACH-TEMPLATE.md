@@ -33,13 +33,13 @@ With authorized access to **Google Search Console and Google Analytics**, we can
 
 **Affordable monthly packages:**
 
-- **Starter — $149/month | 2 articles**
-- **Growth — $249/month | 4 articles**
-- **Authority — $399/month | 8 articles**
+- **Starter — $149 USD per month for 2 articles**
+- **Growth — $249 USD per month for 4 articles**
+- **Authority — $399 USD per month for 8 articles**
 
-No setup fees. No long-term contracts.
+Monthly subscriptions renew automatically. No setup fees. No long-term contracts. Cancel anytime before the next scheduled renewal to avoid future charges.
 
-[International only: Prices in USD. International card payments are accepted through Square.]
+[International only: Square processes payments in U.S. dollars. U.S. and international credit or debit cards are accepted subject to issuer approval. ACH is limited to eligible U.S. bank accounts.]
 
 I'd love to write a **complimentary SEO blog article for [property name], with absolutely no obligation.** Simply reply to request your free sample.
 
@@ -53,7 +53,7 @@ Best regards,
 
 Bryan Williams  
 Founder | Apartment Blog Co.  
-Professional Blogging. Exclusively for the Apartment & Extended-Stay Industry.  
+Professional Blogging. Exclusively for the Apartment Industry.\
 Phone: +1 972-748-3705  
 Email: apartmentblogco@gmail.com  
 5424 Rufe Snow Dr, Ste 304  
@@ -68,3 +68,12 @@ I found your business contact information on [verified source]. This email is a 
 Target traditional and luxury apartments, multifamily management companies, build-to-rent, student housing, 55+ apartment communities, independent senior living, retirement communities, assisted living communities, continuing care retirement communities, corporate housing, furnished and serviced apartments, aparthotels and extended-stay hotels worldwide. Prioritize multi-property operators. Aparthotels and extended-stay hotels remain under Apartment Blog Co. until Hotel Blog Co. is operational. Tailor terminology, benefits, topics and CTA to the property and country. For hospitality, direct bookings means linking to the client's existing reservation page, not managing reservations. Keep pricing and complimentary sample unchanged.
 
 Assisted living scope: target apartment-style assisted living residences and continuing care retirement communities worldwide, focusing on residential accommodations and verified services. Tailor content to community tours, accommodations, amenities, lifestyle and occupancy. Verify care, licensing, staffing, pricing and health claims with the client and require appropriate review; avoid medical advice and unsupported outcome claims. Standalone memory care and skilled nursing remain future expansion opportunities.
+
+## When a prospect is ready to subscribe
+
+1. Record the prospect’s interest. Confirm their selected package and answer remaining questions.
+2. Send the [client onboarding questionnaire](https://apartment-blog-co.pages.dev/get-started/). Review the completed questionnaire and reuse information the client has already provided.
+3. Prepare and send the individualized service agreement. After it is signed, send the verified monthly Square card link or a client-specific ACH invoice for an eligible U.S. bank account, subject to availability.
+4. Confirm successful payment and separate recurring billing authorization through Square, then send the welcome email. Paid work begins after both the signed agreement and payment are in place.
+5. Complete property and keyword research, then confirm the initial article topics and delivery schedule. Write, deliver, revise and publish approved articles within the agreed scope.
+6. Monitor renewals and client satisfaction. Direct cancellation and refund questions to the [Service & Billing Policy](https://apartment-blog-co.pages.dev/service-billing-policy/). Failed or missed payments suspend work immediately. No late fees apply. Services may resume upon payment and mutual confirmation, subject to availability.

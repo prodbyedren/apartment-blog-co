@@ -23,3 +23,5 @@ The Contact page links to the published Google Form owned by Apartment Blog Co. 
 The three sites under `/demos/` use `demo-sites.mjs`, `demo-sites.css`, and one configuration in `content/demos/` for each property. They show distinct styles for multifamily apartments, furnished stays and Senior Apartment Communities. Each configuration holds its navigation topics, images, editorial articles and sample inquiry content. Unsplash source pages are recorded with each image. Demonstration sites carry a fictional-property notice and a `noindex` directive.
 
 For a client build, start with the closest theme and have the property supply or approve its assets, verified details and categories. Adapt the shared layout to the client’s domain and connect the calls to action to the client’s leasing or booking pages. Replace the demonstration copy, sample inquiry and indexing settings with the approved production versions before launch. Deploy through the client's authorized hosting account within its plan terms.
+
+Production redeployment: push a commit to `main` or retry the production deployment in Cloudflare Pages.

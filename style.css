@@ -55,6 +55,39 @@ p{margin:.5rem 0 1rem}
 .callout h2{margin-bottom:0;max-width:25ch}
 .callout .button{background:var(--peach);border-color:var(--peach);color:var(--ink)}
 .callout .button:hover{background:#f7cfac}
+.case-study-preview {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  grid-template-areas: "copy stat" "action stat";
+  gap: .9rem clamp(1.25rem,4vw,3rem);
+  margin: 0;
+  padding: clamp(1.35rem,4vw,2.65rem);
+}
+.case-study-copy { grid-area: copy; }
+.case-study-copy p:last-child { max-width: 48ch; margin: .75rem 0 0; color: #e3eee3; }
+.case-study-preview .button { grid-area: action; justify-self: start; }
+.case-study-preview .button:focus-visible { outline-color: var(--white); }
+.case-study-stat {
+  grid-area: stat;
+  display: grid;
+  gap: .45rem;
+  padding: clamp(1rem,3vw,1.5rem);
+  border: 1px solid #ffffff47;
+  border-radius: .35rem;
+  background: #ffffff0d;
+}
+.case-study-stat strong {
+  color: var(--peach);
+  font: 500 clamp(2.45rem,6vw,4rem)/1 var(--serif);
+}
+.case-study-stat small { color: #e3eee3; }
+@media(max-width:660px) {
+  .case-study-preview {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "copy" "stat" "action";
+  }
+}
+
 footer{margin-top:3rem;border-top:1px solid var(--line);color:var(--muted)}
 .foot p{margin-bottom:0}
 .foot a{overflow-wrap:anywhere}

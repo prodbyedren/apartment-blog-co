@@ -143,7 +143,7 @@ const caseStudyPreview = `<section class="section" id="search-performance-case-s
     <span>Google Search clicks to blog pages in the report</span>
     <small>Dec 3, 2025 to Dec 2, 2026</small>
   </div>
-  ${button('See the results and top articles', '/case-studies/')}
+  <a class="button" href="/case-studies/">See the results and top articles</a>
 </div>
 </section>`;
 page('/portfolio/', 'Apartment blogging portfolio', 'Explore original apartment blog writing samples from Apartment Blog Co.', `<div class="wrap">${intro('Writing portfolio','See our work.','Explore our blog writing.')}<section id="published-work" class="card sample-feature"><div><p class="eyebrow">Published work</p><h2>Second Chance Leasing Dallas</h2><p>Explore published renter guides, neighborhood articles, and second-chance leasing resources for Dallas–Fort Worth and Houston.</p></div>${button('Visit the live blog', 'https://www.secondchanceleasingdallas.com/blog', true)}</section>${caseStudyPreview}<section class="section" aria-labelledby="writing-samples"><h2 id="writing-samples">Professional writing samples</h2>${cards(samples,'/portfolio/')}</section>${cta}</div>`);

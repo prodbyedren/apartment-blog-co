@@ -52,10 +52,13 @@ figcaption { color: var(--muted); margin-top: .45rem; font-size: .82rem; }
 .article { padding-top: .6rem; }
 .article-head { width: min(100%, 49rem); }
 .article-head h1, .page-intro h1 { font-size: clamp(2.4rem, 5vw, 4.4rem); }
+.article-byline { margin-top: .7rem; font-size: .95rem; }
 .article-media img { aspect-ratio: 2 / 1; border-radius: var(--image-radius); }
 .article-body { max-width: 44rem; margin-inline: auto; padding-block: 1.7rem 0; font-size: 1.1rem; }
 .article-body section { margin: 1.5rem 0 2.05rem; }
 .article-body h2 { margin-bottom: .7rem; font-size: clamp(1.6rem, 3.4vw, 2.25rem); }
+.article-body li + li { margin-top: .45rem; }
+.article-body h3 { margin: 1.1rem 0 .35rem; }
 .action-page { max-width: 56rem; padding-bottom: 3rem; }
 .action-details { border: 1px solid var(--line); background: var(--surface); border-radius: var(--image-radius); padding: clamp(1.1rem, 3vw, 2rem); margin-block: 1.5rem; }
 .action-details ul { padding-left: 1.3rem; margin-block: .8rem; }

@@ -20,6 +20,7 @@ function photoCredit(photo) {
 
 function layout(demo, {origin, path, title, description, content, heroPhoto}) {
   const url = origin + path;
+  const pageTitle = title.includes(demo.name) ? title : `${title} | ${demo.name}`;
   const home = demoPath(demo);
   const actionLabel = escape(demo.action.label);
   const navLink = (href, label, className = '') => `<a href="${href}"${path === href ? ' aria-current="page"' : ''}${className ? ` class="${className}"` : ''}>${label}</a>`;
@@ -30,11 +31,11 @@ function layout(demo, {origin, path, title, description, content, heroPhoto}) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${escape(title)} | ${escape(demo.name)}</title>
+<title>${escape(pageTitle)}</title>
 <meta name="description" content="${escape(description)}">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="${escape(url)}">
-<meta property="og:title" content="${escape(title)} | ${escape(demo.name)}">
+<meta property="og:title" content="${escape(pageTitle)}">
 <meta property="og:description" content="${escape(description)}">
 <meta property="og:image" content="${escape(photoUrl(photo, 1280))}">
 <meta property="og:image:alt" content="${escape(photo.alt)}">
@@ -130,16 +131,32 @@ function articleContent(demo, article) {
     ...others.filter((candidate) => candidate.topic === article.topic),
     ...others.filter((candidate) => candidate.topic !== article.topic),
   ].slice(0, 3);
+  const sections = article.sections.map(([heading, ...blocks]) => {
+    const body = blocks.map((block) => Array.isArray(block)
+      ? `<ul>${block.map((item) => `<li>${escape(item)}</li>`).join('')}</ul>`
+      : `<p>${escape(block)}</p>`).join('');
+    return `<section><h2>${escape(heading)}</h2>${body}</section>`;
+  }).join('');
+  const faq = article.faq?.length
+    ? `<section><h2>Frequently asked questions</h2>${article.faq.map(([question, answer]) =>
+      `<h3>${escape(question)}</h3><p>${escape(answer)}</p>`,
+    ).join('')}</section>`
+    : '';
+  const updated = article.updated
+    ? ` · Updated <time datetime="${escape(article.updated)}">${new Date(article.updated).toLocaleDateString('en-US', {dateStyle: 'long', timeZone: 'UTC'})}</time>`
+    : '';
   return `<div class="container">
   <article class="article">
     <header class="article-head">
       <a class="eyebrow" href="${topicPath(demo, article.topic)}">${escape(topic.title)}</a>
       <h1>${escape(article.title)}</h1>
       <p class="lede">${escape(article.description)}</p>
+      <p class="article-byline">By Apartment Blog Co.${updated}</p>
     </header>
     <figure class="article-media">${image(photo, {priority: true, wide: true})}${photoCredit(photo)}</figure>
     <div class="article-body">
-      ${article.sections.map(([heading, ...paragraphs]) => `<section><h2>${escape(heading)}</h2>${paragraphs.map((paragraph) => `<p>${escape(paragraph)}</p>`).join('')}</section>`).join('')}
+      ${sections}
+      ${faq}
       <p><a class="button" href="${actionPath(demo)}">${escape(demo.action.label)}</a></p>
     </div>
   </article>

@@ -12,13 +12,17 @@ Hi [verified first name], [or Hello, if unavailable]
 
 I came across [Property name] and was impressed by [one specific, verified detail].
 
-My name is Bryan Williams, founder of Apartment Blog Co. With over 20 years of apartment industry experience, I specialise in professional SEO blog writing for apartment businesses worldwide.
+My name is Bryan Williams, founder of Apartment Blog Co. With over 20 years of apartment locating and blogging experience, including operating https://www.secondchanceleasingdallas.com/, I specialise in professional SEO blog writing for apartment businesses worldwide.
+
+**Proven blog experience:** Our Second Chance Leasing Dallas case study reports 4,703 Google clicks and 326,151 impressions for blog articles (historical results, not projected client outcomes).
 
 **Our content can help support:**
 
 - **Google and AI search visibility**
 - More direct [rental enquiries, tours or bookings, as appropriate]
 - Long-term organic website traffic
+
+With authorised access, we use **Google Search Console and Google Analytics** to monitor blog performance and guide future topics.
 
 **Three personalised blog ideas for [Property name]:**
 
@@ -58,7 +62,7 @@ SEO results vary based on competition, market conditions and website performance
 
 I found your business contact information on [verified source]. This email is a business solicitation. To stop receiving future emails, simply reply "Unsubscribe."
 
-Internal notes (not part of the sent email): Adapt spelling to the recipient's market; use (972) 748-3705 for U.S. prospects. Keep the phone in the signature only. Verify current prices and founding offer eligibility before quoting. First five eligible subscribing clients save $50 monthly for their first 12 continuous months; planned standard rates are $199/$299/$449 USD. Do not imply scarcity without verification. Keep one primary question-based close; do not add "Simply reply to request your free sample" or "Let's get started!" Preserve both links, contact-source disclosure and opt-out. Never use the words "promise" or "guarantee" in sales copy.
+Internal notes (not part of the sent email): Adapt spelling to the recipient's market; use (972) 748-3705 for U.S. prospects. Keep the phone in the signature only. Verify current prices and founding offer eligibility before quoting. First five eligible subscribing clients save $50 monthly for their first 12 continuous months; planned standard rates are $199/$299/$449 USD. Do not imply scarcity without verification. Keep one primary question-based close; do not add "Simply reply to request your free sample" or "Let's get started!" Preserve all three links (Second Chance Leasing Dallas, Apartment Blog Co. and Get Started), the historical blog case study figures, the analytics monitoring statement, contact-source disclosure and opt-out. Verify historical figures against the published case study before quoting; never silently remove these credibility elements when shortening copy. Never use the words "promise" or "guarantee" in sales copy.
 
 ## Follow-up for an interested prospect
 

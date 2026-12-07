@@ -12,10 +12,6 @@ Hi [verified first name], [or Hello, if unavailable]
 
 I came across [Property name] and was impressed by [one specific, verified detail].
 
-My name is Bryan Williams, founder of Apartment Blog Co. With over 20 years of apartment locating and blogging experience, including operating https://www.secondchanceleasingdallas.com/, I specialise in professional SEO blog writing for apartment businesses worldwide.
-
-**Proven blog experience:** Our Second Chance Leasing Dallas case study reports 4,703 Google clicks and 326,151 impressions for blog articles (historical results, not projected client outcomes).
-
 **Our content can help support:**
 
 - **Google and AI search visibility**
@@ -37,6 +33,10 @@ With authorised access, we use **Google Search Console and Google Analytics** to
 - Authority — **$399 USD** | 8 articles
 
 No setup fees for writing packages. No long-term contracts.
+
+My name is Bryan Williams, founder of [Apartment Blog Co.](https://apartment-blog-co.pages.dev/) With over 20 years of apartment locating and blogging experience, including operating [Second Chance Leasing Dallas](https://www.secondchanceleasingdallas.com/), I specialise in professional SEO blog writing for apartment businesses worldwide.
+
+**Proven blog experience:** Our Second Chance Leasing Dallas case study reports 4,703 Google clicks and 326,151 impressions for blog articles (historical results, not projected client outcomes).
 
 I'd love the opportunity to earn your business with a **complimentary SEO blog article, with absolutely no obligation.**
 

@@ -1,39 +1,66 @@
 # Apartment Blog Co. master sales and outreach template
 
-Use apartmentblogco@gmail.com only. Check Gmail sent and drafts and the Already Emailed, Unsubscribed, Prospects and Active Customers tabs. Verify the decision-maker, business contact and property facts on the company’s official website. Use the verified first name. Address the [Property name] team when a name is unavailable. Check applicable electronic marketing and housing rules and obtain consent where required. Keep copy inclusive and adapt spelling and terminology to the property’s market. Use USD for pricing and make measured claims about SEO outcomes. Send only with explicit authorization.
+Use apartmentblogco@gmail.com only. Check Gmail sent and drafts and the Already Emailed, Unsubscribed, Prospects and Active Customers tabs. Verify the decision-maker, business contact and property facts on the company’s official website. Use the verified first name. Use Hello, when a name is unavailable; never invent a name or address a generic team. Check applicable electronic marketing and housing rules and obtain consent where required. Keep copy inclusive and adapt spelling and terminology to the property’s market. Use USD for pricing and make measured claims about SEO outcomes. Send only with explicit authorization.
 
-Prepare five property-specific article ideas with a short angle for each. At least two should feature the property, nearby destinations or its verified amenities. Offer qualified new prospects a complimentary article with no obligation. Move directly to the onboarding steps when the prospect is ready to subscribe.
+Prepare three concise, property-specific SEO article titles, each naturally including the property or company name: one branded topic, one local guide and one lifestyle, amenity or relevant customer question. No separate angle descriptions are needed in the initial email. Offer qualified new prospects a complimentary article with no obligation. Move directly to the onboarding steps when the prospect is ready to subscribe.
 
 ## First outreach email
 
-**Subject** [Property name] — A complimentary SEO blog article
+**Subject:** Free SEO Blog Article for [Property name]
 
-Hi [verified first name or property team],
+Hi [verified first name], [or Hello, if unavailable]
 
-I noticed [specific, verified detail about the property]. I’m Bryan Williams, founder of Apartment Blog Co., an **SEO content marketing company for apartment communities**. I bring **over 20 years of apartment locating and blogging experience**, including [Second Chance Leasing Dallas](https://www.secondchanceleasingdallas.com/).
+I came across [Property name] and was impressed by [one specific, verified detail].
 
-We turn the questions renters search for into professionally researched blog articles that help prospective renters discover [Property name] through organic search and guide readers to tour, apply or inquire. With authorized access, we use **Google Search Console and Google Analytics** to see what readers find and guide future topics.
+I'm Bryan Williams, founder of Apartment Blog Co. With over 20 years of apartment industry experience, I specialise in SEO blog writing for apartment businesses worldwide.
 
-**Article ideas for [Property name]**
+**Our content can help support:**
 
-1. [Property-specific title and short angle]
-2. [Title featuring a verified amenity, floor plan or nearby destination, with a short angle]
-3. [Local search question and short angle]
-4. [Title and short angle for a second renter question]
-5. [Title and short angle tied to a verified leasing or retention priority]
+- Google and AI search visibility and organic traffic
+- More direct [rental enquiries, tours or bookings, as appropriate]
+- Long-term brand awareness
 
-[If founding spots remain] **Founding client monthly plans** Starter **$149 USD** for 2 articles (planned standard rate ~~$199~~), Growth **$249 USD** for 4 (~~$299~~), or Authority **$399 USD** for 8 (~~$449~~). The first five subscribing clients save $50 per month. Your rate is protected for your first 12 months while your subscription remains active.
+With authorised access, we use Google Search Console and Google Analytics to guide future topics.
 
-Would you like a **complimentary SEO blog article for [Property name]** with no obligation? Reply with the idea you’d like to see. [Services and portfolio](https://apartment-blog-co.pages.dev/) · [Get started](https://apartment-blog-co.pages.dev/get-started/)
+**Three personalised blog ideas for [Property name]:**
 
-Bryan Williams\
-Founder, Apartment Blog Co.\
-SEO Content Marketing for Apartment Communities\
-More Visibility. More Traffic. More Leasing Opportunities.\
-+1 972-748-3705 · apartmentblogco@gmail.com\
-5424 Rufe Snow Dr, Ste 304, North Richland Hills, TX 76180, United States
+- [Branded property-specific title]
+- [Local guide featuring property name]
+- [Lifestyle, amenity or relevant customer question featuring property name]
 
-I found your business contact information on [verified source]. To stop receiving outreach, reply “Unsubscribe.”
+**Founding client monthly pricing** [only if verified available; otherwise use verified current rates and change heading to Monthly pricing]:
+
+- Starter — **$149 USD** | 2 articles
+- Growth — **$249 USD** | 4 articles
+- Authority — **$399 USD** | 8 articles
+
+No setup fees for writing packages. No long-term contracts.
+
+I'd love the opportunity to earn your business with a **complimentary SEO blog article, with absolutely no obligation.**
+
+**Which of the three topics above would you like me to write for your free article?**
+
+Website and published case studies:
+https://apartment-blog-co.pages.dev/
+
+Get started:
+https://apartment-blog-co.pages.dev/get-started/
+
+Best regards,
+
+**Bryan Williams**
+Founder | Apartment Blog Co.
+Professional Blogging. Exclusively for the Apartment Industry.
+Phone: +1 972-748-3705
+Email: apartmentblogco@gmail.com
+5424 Rufe Snow Dr, Ste 304
+North Richland Hills, TX 76180, USA
+
+SEO results vary based on competition, market conditions and website performance.
+
+I found your business contact information on [verified source]. This email is a business solicitation. To stop receiving future emails, simply reply "Unsubscribe."
+
+Internal notes (not part of the sent email): Adapt spelling to the recipient's market; use (972) 748-3705 for U.S. prospects. Keep the phone in the signature only. Verify current prices and founding offer eligibility before quoting. First five eligible subscribing clients save $50 monthly for their first 12 continuous months; planned standard rates are $199/$299/$449 USD. Do not imply scarcity without verification. Keep one primary question-based close; do not add "Simply reply to request your free sample" or "Let's get started!" Preserve both links, contact-source disclosure and opt-out. Never use the words "promise" or "guarantee" in sales copy.
 
 ## Follow-up for an interested prospect
 

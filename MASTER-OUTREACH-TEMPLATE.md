@@ -12,15 +12,13 @@ Hi [verified first name], [or Hello, if unavailable]
 
 I came across [Property name] and was impressed by [one specific, verified detail].
 
-I'm Bryan Williams, founder of Apartment Blog Co. With over 20 years of apartment industry experience, I specialise in SEO blog writing for apartment businesses worldwide.
+My name is Bryan Williams, founder of Apartment Blog Co. With over 20 years of apartment industry experience, I specialise in professional SEO blog writing for apartment businesses worldwide.
 
 **Our content can help support:**
 
-- Google and AI search visibility and organic traffic
+- **Google and AI search visibility**
 - More direct [rental enquiries, tours or bookings, as appropriate]
-- Long-term brand awareness
-
-With authorised access, we use Google Search Console and Google Analytics to guide future topics.
+- Long-term organic website traffic
 
 **Three personalised blog ideas for [Property name]:**
 

@@ -1,0 +1,56 @@
+{
+  "title": "How to Tell If Your Apartment Blog Is Generating Leasing Leads",
+  "category": "Multifamily marketing",
+  "date": "2026-12-07",
+  "description": "Learn how to measure apartment blog leads with Google Search Console, GA4 and your leasing CRM, from the first search click to a confirmed apartment tour.",
+  "sections": [
+    [
+      "Start with one renter question and one next step",
+      "A renter searches for apartments that allow two dogs and lands on your community’s pet-policy guide. The article answers their question, then sends them to available floor plans. Later, they book a tour. Did the blog help? It may have, but the search click, the floor-plan visit and the booked tour are three different signals.",
+      "Start with one article tied to a real leasing question. Give readers one clear next step, such as checking availability or scheduling a tour. Then measure what happens at each step instead of treating every blog visit as a lead."
+    ],
+    [
+      "Use Search Console to see how renters find the article",
+      "In Google Search Console, open the Search results performance report and filter the Pages tab to the article URL. Record impressions and clicks, then look at the Queries tab for the search terms Google reports. Are people finding the post for questions that match what your property actually offers?",
+      "Search Console can show that the page attracted clicks from Google Search. It can’t tell you which individual renter booked a tour, and some queries won’t appear in the report."
+    ],
+    [
+      "Use GA4 to see whether readers take the next step",
+      "In Google Analytics 4, use Path exploration to see which pages people visit after the article. If you want to measure a specific button rather than just the next page, configure and test a click event for that button. Keep actions like viewing floor plans or clicking Schedule a Tour separate from successful tour bookings or inquiry submissions.",
+      "If your scheduling tool is on another domain, your tracking may stop at the click unless the vendor supports measurement or an integration. Cross-domain measurement can help when both domains can use the same Google tag. Test the full flow on mobile and check that a completed booking is counted once, not once per refresh."
+    ],
+    [
+      "Use your leasing CRM to confirm the lead or tour",
+      "Check your leasing system for completed inquiries and confirmed tours. If it can retain the original landing page or a reliable source field, use that information to identify blog-assisted leads. Keep scheduled tours separate from completed tours, and avoid counting the same renter twice if they submit a form and call.",
+      "If the source is missing or a renter comes back through another channel, mark the connection as unknown rather than crediting the blog. A blog can help someone decide to tour without being the last thing they clicked."
+    ],
+    [
+      "Build a monthly report your leasing team can use",
+      "Start with a rolling 28-day view and keep the raw counts alongside any rates. Give each article a row with its search impressions and clicks, sessions that started on the article, next-step clicks, and confirmed leads or tours you can reliably connect to it. These tools count different things, so don’t divide CRM tour totals by Search Console clicks and call it a conversion rate.",
+      [
+        "Impressions but few clicks: check whether the title and topic match the searches that show up.",
+        "Readers land on the article but rarely move on: check the mobile layout and make the next step more relevant.",
+        "Tour-button clicks but no recorded bookings: test the scheduling flow and verify what the leasing system records before blaming the article."
+      ],
+      "Start with two or three articles and look for patterns over several reporting periods. A handful of visits can point to a broken button, but it’s not enough to decide that a topic works or doesn’t."
+    ],
+    [
+      "See what this could look like for your community",
+      "Apartment Blog Co. writes property-specific articles around real renter questions. With authorized access, we can use Search Console and Google Analytics to see how people find the content and what they do next. Request a complimentary, no-obligation sample article tailored to your community so you can see the topic, the writing and the next step we’d give readers."
+    ]
+  ],
+  "sources": [
+    [
+      "Google Search Console: Performance report",
+      "https://support.google.com/webmasters/answer/17010961"
+    ],
+    [
+      "Google Analytics 4: Path exploration",
+      "https://support.google.com/analytics/answer/9317498"
+    ],
+    [
+      "Google Analytics 4: Cross-domain measurement",
+      "https://support.google.com/analytics/answer/10071811"
+    ]
+  ]
+}

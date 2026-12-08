@@ -171,13 +171,27 @@ page('/contact/', 'Contact and request an apartment blog sample', 'Contact Apart
 <div class="card narrow"><h2>Contact</h2><p><a href="mailto:${email}">${email}</a></p><p><a href="tel:+19727483705">+1 972-748-3705</a></p></div><section class="section narrow"><h2>Ready to start your property blog?</h2><p>Confirm your package, complete the questionnaire and sign your service agreement before paying through Square.</p>${button('Get started','/get-started/')}</section></div>`);
 page('/get-started/', 'Get started with Apartment Blog Co.', 'Choose an apartment SEO content marketing plan or managed blog website service, complete the onboarding questionnaire and confirm your Square payment steps.', `<div class="wrap">${intro('Get started','Start your SEO content marketing plan.','Choose a writing plan to open a questionnaire with your package already selected.')}${onboardingSteps}<section class="section" aria-labelledby="writing-onboarding"><h2 id="writing-onboarding">Choose your SEO content marketing plan</h2>${pricing}</section>${questionnaire}<section class="section narrow" id="website-onboarding"><h2>Start a blog website project</h2><ol><li>Complete the questionnaire and tell us about your existing website and the blog you need.</li><li>We’ll confirm the project scope, your hosting and domain setup, and when management will begin. Review and sign your development agreement.</li><li>Pay the <strong>$499 USD one-time development fee</strong> through the Square link we send. When management is scheduled to begin, use its separate <strong>$99 USD monthly</strong> checkout. Square charges the first month at checkout and renews the subscription automatically each month.</li></ol><p>Choose a separate writing plan if you’d like us to create the articles for your blog.</p><p><a href="/managed-blog-websites/">Explore managed blog website services</a></p></section><p><a class="textlink" href="/pricing/#payment-options">See Square payment options ↗</a> <a class="textlink" href="${policyPath}">Read the service and billing policy ↗</a></p></div>`);
 page(policyPath, 'Service and billing policy', 'Billing, cancellation, refund and revision terms for Apartment Blog Co. writing subscriptions and managed blog websites.', `<div class="wrap">${renderBillingTerms('h1')}</div>`);
+const articleBlock = (block) => {
+  if (Array.isArray(block)) return `<ul>${block.map(line => `<li>${escape(line)}</li>`).join('')}</ul>`;
+  if (typeof block === 'string') return `<p>${escape(block)}</p>`;
+  if (typeof block.quote === 'string') return `<blockquote><p>${escape(block.quote)}</p></blockquote>`;
+  if (Array.isArray(block.paragraph)) {
+    const paragraph = block.paragraph.map(part => {
+      if (typeof part === 'string') return escape(part);
+      if (typeof part.strong === 'string') return `<strong>${escape(part.strong)}</strong>`;
+      const href = new URL(part.href, site);
+      if (typeof part.link !== 'string' || href.protocol !== 'https:') throw new Error('Article links must use HTTPS');
+      return `<a href="${escape(href.href)}">${escape(part.link)}</a>`;
+    }).join('');
+    return `<p>${paragraph}</p>`;
+  }
+  throw new Error('Unrecognized article content block');
+};
 for (const [items, base, label] of [[articles,'/blog/','Blog'],[samples,'/portfolio/','Portfolio']]) {
   for (const item of items) {
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug)) throw new Error('Invalid article slug: '+item.slug);
     const sections = item.sections.map(([heading, ...blocks]) => {
-      const content = blocks.map((block) => Array.isArray(block)
-        ? `<ul>${block.map((line) => `<li>${escape(line)}</li>`).join('')}</ul>`
-        : `<p>${escape(block)}</p>`).join('');
+      const content = blocks.map(articleBlock).join('');
       return `<section><h2>${escape(heading)}</h2>${content}</section>`;
     }).join('');
     const faq = item.faq?.length
@@ -194,7 +208,7 @@ for (const [items, base, label] of [[articles,'/blog/','Blog'],[samples,'/portfo
       ? ` · Updated <time datetime="${escape(item.updated)}">${new Intl.DateTimeFormat('en-US', {dateStyle: 'long', timeZone: 'UTC'}).format(new Date(item.updated))}</time>`
       : item.date ? ` · <time datetime="${escape(item.date)}">${escape(item.date)}</time>` : '';
     const related = items.filter(({slug}) => slug !== item.slug).slice(0,2).map(({slug,title}) => `<li><a href="${base}${slug}/">${escape(title)}</a></li>`).join('');
-    page(base+item.slug+'/',item.title,item.description,`<div class="wrap"><article class="prose"><a class="textlink" href="${base}">← Back to ${label.toLowerCase()}</a><header><p class="eyebrow">${base === '/portfolio/' ? 'Writing sample · ' : ''}${escape(item.category)}</p><h1>${escape(item.title)}</h1><p class="lede">${escape(item.description)}</p><p>By ${brand}${time}</p></header>${articlePhoto(item)}${sections}${faq}${sources}${item.slug === 'reduce-apartment-listing-website-dependence' ? '<section><h2>Explore our work and services</h2><p><a href="/case-studies/">Search performance case study</a> · <a href="/pricing/">Monthly blogging packages</a> · <a href="/contact/#request-sample">Request a complimentary article</a></p></section>' : ''}${related ? `<section><h2>Related reading</h2><ul>${related}</ul></section>` : ''}</article>${cta}</div>`,item);
+    page(base+item.slug+'/',item.title,item.description,`<div class="wrap"><article class="prose"><a class="textlink" href="${base}">← Back to ${label.toLowerCase()}</a><header><p class="eyebrow">${base === '/portfolio/' ? 'Writing sample · ' : ''}${escape(item.category)}</p><h1>${escape(item.title)}</h1><p class="lede">${escape(item.description)}</p><p>By ${brand}${time}</p></header>${articlePhoto(item)}${(item.intro || []).map(articleBlock).join('')}${sections}${faq}${sources}${item.slug === 'reduce-apartment-listing-website-dependence' ? '<section><h2>Explore our work and services</h2><p><a href="/case-studies/">Search performance case study</a> · <a href="/pricing/">Monthly blogging packages</a> · <a href="/contact/#request-sample">Request a complimentary article</a></p></section>' : ''}${related ? `<section><h2>Related reading</h2><ul>${related}</ul></section>` : ''}</article>${cta}</div>`,item);
   }
 }
 page('/404.html','Page unavailable','This page could not be found.',`<div class="wrap">${intro('404','Page unavailable.','Find our articles and writing samples from the homepage.')}${button('Go to homepage','/')}</div>`,null,true);

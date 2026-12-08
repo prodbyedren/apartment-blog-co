@@ -1,0 +1,51 @@
+{
+  "title": "How to Answer “Is This Apartment Noisy?” on Your Leasing Website",
+  "category": "Leasing Content",
+  "date": "2026-12-08",
+  "description": "Help renters compare apartment noise before a tour using unit-specific facts, a short listening checklist, and a sample reply for your leasing team.",
+  "photoId": "1560448075-bb485b067938",
+  "intro": [
+    "A renter asks if a one-bedroom is quiet. “It’s usually pretty quiet” doesn’t tell them whether the bedroom faces the road, whether the apartment is next to an elevator, or whether the model they’re touring sits in a different building.",
+    "If your leasing team hears this question often, turn it into a short guide. Give renters a way to compare apartment locations before they book a tour."
+  ],
+  "sections": [
+    [
+      "Start with the exact apartment",
+      "Two apartments with the same layout can face different parts of the property. One bedroom might face a courtyard while another overlooks the parking entrance. Start with facts your team can check on a site map or walk-through:",
+      [
+        "Which way the bedroom and living room face",
+        "Whether the front door is near an elevator, stairwell, or main entrance",
+        "Whether the apartment is close to a garage gate, pool, loading area, or busy road",
+        "Whether there’s another apartment directly above it"
+      ],
+      "Describe what’s there instead of calling a unit “silent” or “soundproof.” A model tour shows the layout, but it can’t tell renters what they’ll hear in a different building."
+    ],
+    [
+      "Give renters something to listen for on a tour",
+      "If the actual apartment is available to tour, give renters a moment in the bedroom with the windows closed and, where practical, open. Let them listen from the living room and hallway too. If noise at a particular time matters to them, ask when they’re usually home. A midday tour may feel different from the same spot during the evening rush.",
+      "If they can’t tour the actual apartment, show them where it sits on the property map and explain how its location differs from the model."
+    ],
+    [
+      "Give your leasing team a reply they can use",
+      "Here’s an example for a fictional property:",
+      {
+        "quote": "The model and Apartment 214 share the same layout, but they face different sides of the building. The model faces the courtyard. In 214, the bedroom faces the parking entrance. If you’d rather be on the courtyard side, I can check which apartments are available there."
+      },
+      {
+        "paragraph": [
+          "Link the guide to your property map or available floor plans and give renters an easy next step: ",
+          {"strong": "Ask about a specific apartment."},
+          " Keep individual unit details in the listing or leasing reply so the guide stays useful after that apartment is leased."
+        ]
+      },
+      {
+        "paragraph": [
+          {"strong": "What question does your leasing team keep answering?"},
+          " ",
+          {"link": "Request a complimentary, no-obligation sample article for your community", "href": "https://apartment-blog-co.pages.dev/get-started/"},
+          "."
+        ]
+      }
+    ]
+  ]
+}

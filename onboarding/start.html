@@ -10,17 +10,20 @@
 <form id="signup" hidden><div hidden aria-hidden="true"><input name="companyFax" tabindex="-1" autocomplete="off"></div>
 <section class="card"><h2>Your business details</h2><div class="grid">
 <label>Client legal business name<input name="company" autocomplete="organization" required maxlength="180"></label>
-<label>Property name<input name="property" maxlength="160"></label>
-<label>Property website <span class="muted">(optional)</span><input type="text" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" name="website" placeholder="example.com" maxlength="250"></label>
-<label>Property location<input name="location" autocomplete="off" maxlength="160"></label>
 <label>Authorized representative’s full name<input name="name" autocomplete="name" required maxlength="120"></label>
 <label>Title or role<input name="title" autocomplete="organization-title" required maxlength="100"></label>
 <label>Work email<input type="email" name="email" autocomplete="email" required maxlength="160"></label>
-<label>Phone <span class="muted">(optional)</span><input type="tel" name="phone" autocomplete="tel" maxlength="45"></label>
 </div>
 <label class="stack">Who approves your blog posts?<select id="approverMode" name="approverMode"><option value="signer">Same as the signer</option><option value="different">Someone else</option></select></label>
 <div class="grid" id="approverFields" hidden><label>Blog approver’s full name<input name="approverName" maxlength="120"></label><label>Blog approver’s work email <span class="muted">(optional)</span><input type="email" name="approverEmail" maxlength="160"></label></div>
-<details class="stack"><summary>Optional: Tell us what to write about</summary>
+<details class="stack" id="projectDetails"><summary>Optional: Property details and writing preferences</summary>
+<p class="muted">Skip this if you’re in a hurry. You can share these details when we email you about your first articles.</p>
+<div class="grid">
+<label>Property name<input name="property" maxlength="160"></label>
+<label>Property website <span class="muted">(optional)</span><input type="text" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" name="website" placeholder="example.com" maxlength="250"></label>
+<label>Property location<input name="location" autocomplete="off" maxlength="160"></label>
+<label>Phone <span class="muted">(optional)</span><input type="tel" name="phone" autocomplete="tel" maxlength="45"></label>
+</div>
 <label class="stack">Leasing priorities, topics, locations, brand voice, details to avoid<textarea name="priorities" rows="3" maxlength="1500"></textarea></label>
 <label class="stack">Preferred delivery or publishing<textarea name="approval" rows="2" maxlength="600"></textarea></label>
 <label class="stack">Links to approved assets, preferred calls to action, or other notes<textarea name="assets" rows="2" maxlength="600"></textarea></label>
@@ -86,7 +89,7 @@ function normalizeWebsite(fieldValue){
 }
 f.addEventListener('submit',e=>{
  e.preventDefault();if(busy||!cb.checked||!f.reportValidity()||!allowedPlans.has(activePlan))return;
- const data=Object.fromEntries(new FormData(f));try{data.website=normalizeWebsite(data.website)}catch(err){$('status').textContent=err.message;f.elements.website.focus();return;}data.agreed=true;data.version=cfg.version;
+ const data=Object.fromEntries(new FormData(f));try{data.website=normalizeWebsite(data.website)}catch(err){$('status').textContent=err.message;$('projectDetails').open=true;f.elements.website.focus();return;}data.agreed=true;data.version=cfg.version;
  const serialized=JSON.stringify(data);if(serialized!==previousPayload){requestId=Array.from(crypto.getRandomValues(new Uint8Array(16)), x=>x.toString(16).padStart(2,'0')).join('');previousPayload=serialized;}data.requestId=requestId;
  busy=true;btn.disabled=true;btn.textContent='Saving agreement…';$('status').textContent='';
  api('direct-sign',data).then(show).catch(fail);
@@ -105,6 +108,7 @@ function applyPrefill(){
     if(name==='website'){try{normalizeWebsite(value)}catch{continue;}}
     field.value=value;
     if(!field.validity.valid){field.value='';continue;}
+    if(['property','website','location'].includes(name))$('projectDetails').open=true;
     populated=true;
   }
   const chosen=params.get('plan');

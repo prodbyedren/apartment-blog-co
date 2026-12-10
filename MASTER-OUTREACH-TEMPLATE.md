@@ -46,7 +46,7 @@ Website and published case studies:
 https://apartment-blog-co.pages.dev/
 
 Get started:
-https://apartment-blog-co.pages.dev/get-started/
+https://apartment-blog-co.pages.dev/sign-up/
 
 Best regards,
 
@@ -72,7 +72,7 @@ Hi [first name],
 
 We discussed [property, topic or leasing priority]. The [Plan] plan includes [count] professionally researched SEO blog articles per month at [verified amount] USD, including keyword research, SEO titles and descriptions, suggested internal links and one in-scope revision per article.
 
-Please complete the [client onboarding questionnaire](https://apartment-blog-co.pages.dev/get-started/). I’ll confirm the scope and send your service agreement for signature, then follow up with the Square payment link.
+Please use [Sign Up for New Client](https://apartment-blog-co.pages.dev/sign-up/) to confirm your details and sign the agreement online. On the next screen, you can continue straight to Square.
 
 Thanks,\
 Bryan
@@ -95,8 +95,8 @@ Assisted living scope: target apartment-style assisted living residences and con
 ## When a prospect is ready to subscribe
 
 1. Record the prospect’s interest. Confirm their selected package and answer remaining questions.
-2. Send the [client onboarding questionnaire](https://apartment-blog-co.pages.dev/get-started/). Review the completed questionnaire and reuse information the client has already provided.
-3. Prepare and send the individualized service agreement. After it is signed, send the verified monthly Square card link or a client-specific ACH invoice for an eligible U.S. bank account, subject to availability.
+2. Send only [Sign Up for New Client](https://apartment-blog-co.pages.dev/sign-up/) for a ready-to-buy writing client. Reuse any details the client has already supplied.
+3. The client reviews and signs the agreement online, then continues to their plan’s Square checkout. Coordinate separately if they request other payment arrangements.
 4. Confirm successful payment and separate recurring billing authorization through Square, then send the welcome email. Paid work begins after both the signed agreement and payment are in place.
 5. Complete property and keyword research, then confirm the initial article topics and delivery schedule. Write, deliver, revise and publish approved articles within the agreed scope.
 6. Monitor renewals and client satisfaction. Direct cancellation and refund questions to the [Service & Billing Policy](https://apartment-blog-co.pages.dev/service-billing-policy/). Failed or missed payments suspend work immediately. No late fees apply. Services may resume upon payment and mutual confirmation, subject to availability.

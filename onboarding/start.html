@@ -119,6 +119,8 @@ function applyPrefill(){
   clearAgree();
 }
 $('approverMode').addEventListener('change',toggleApprover);
+const planFromLink=new URLSearchParams(location.search).get('plan');
+if(allowedPlans.has(planFromLink)){plan.value=planFromLink;activePlan=planFromLink;}
 applyPrefill();toggleApprover();
 $('boot').textContent='';f.hidden=false;paint();
 </script></html>

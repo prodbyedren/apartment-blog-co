@@ -6,6 +6,7 @@
 
 <div id="intro"><p class="eyebrow">Step 1 of 2 · Sign up</p><h1>Start your apartment blog.</h1><p>Choose your plan, enter your details, and sign below. You won’t need to open your inbox to finish signup.</p></div>
 <p id="boot" role="status" class="status"></p>
+<p id="prefillReview" class="pills" hidden>Some details are prefilled. Please review or correct them, choose who will approve your blog posts, and confirm the agreement when you’re ready.</p>
 <form id="signup" hidden><div hidden aria-hidden="true"><input name="companyFax" tabindex="-1" autocomplete="off"></div>
 <section class="card"><h2>Your business details</h2><div class="grid">
 <label>Client legal business name<input name="company" autocomplete="organization" required maxlength="180"></label>
@@ -91,6 +92,33 @@ f.addEventListener('submit',e=>{
  api('direct-sign',data).then(show).catch(fail);
 });
 function toggleApprover(){const more=$('approverMode').value==='different';$('approverFields').hidden=!more;f.elements.approverName.disabled=!more;f.elements.approverEmail.disabled=!more;f.elements.approverName.required=more;}
-$('approverMode').addEventListener('change',toggleApprover);toggleApprover();
+function applyPrefill(){
+  const fragment=location.hash.slice(1);
+  if(!fragment||fragment.length>6000)return;
+  const params=new URLSearchParams(fragment);
+  if(params.get('prefill')!=='1')return;
+  const fields=['name','title','email','company','property','website','location'];
+  let populated=false;
+  for(const name of fields){
+    const field=f.elements.namedItem(name), value=(params.get(name)||'').trim();
+    if(!value||value.length>field.maxLength||/[\x00-\x1f\x7f]/.test(value))continue;
+    if(name==='website'){try{normalizeWebsite(value)}catch{continue;}}
+    field.value=value;
+    if(!field.validity.valid){field.value='';continue;}
+    populated=true;
+  }
+  const chosen=params.get('plan');
+  if(allowedPlans.has(chosen)){plan.value=chosen;activePlan=chosen;populated=true;}
+  if(!populated)return;
+  const approver=$('approverMode'), prompt=new Option('Choose who approves your blog posts','',true,true);
+  prompt.disabled=true;
+  approver.prepend(prompt);
+  approver.required=true;
+  approver.value='';
+  $('prefillReview').hidden=false;
+  clearAgree();
+}
+$('approverMode').addEventListener('change',toggleApprover);
+applyPrefill();toggleApprover();
 $('boot').textContent='';f.hidden=false;paint();
 </script></html>

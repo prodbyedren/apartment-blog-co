@@ -10,7 +10,7 @@
 <section class="card"><h2>1. Your business details</h2><div class="grid">
 <label>Client legal business name<input name="company" autocomplete="organization" required maxlength="180"></label>
 <label>Property name<input name="property" maxlength="160"></label>
-<label>Property website<input type="url" name="website" placeholder="https://" maxlength="250"></label>
+<label>Property website <span class="muted">(optional)</span><input type="text" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" name="website" placeholder="example.com" maxlength="250"></label>
 <label>Property location<input name="location" autocomplete="off" maxlength="160"></label>
 <label>Authorized representative’s full name<input name="name" autocomplete="name" required maxlength="120"></label>
 <label>Title or role<input name="title" autocomplete="organization-title" required maxlength="100"></label>
@@ -56,7 +56,18 @@ for(const n of ['name','company','title','email']) f.elements[n].addEventListene
 cb.addEventListener('change',()=>{const n=f.elements.name.value.trim();if(cb.checked&&!n){clearAgree();f.elements.name.reportValidity();return}sig.value=cb.checked?n:'';$('sigbox').hidden=!cb.checked;});
 function fail(e){busy=false;btn.disabled=false;$('status').textContent=e?.message||'Unable to submit. Please try again.'}
 function show(r){busy=false;f.hidden=true;$('result').hidden=false;$('resultTitle').textContent=LIVE?'Agreement received':'Test submission complete';$('receipt').textContent='Signature: '+r.signature+'\nPlan: '+activePlan+'\nBox checked: Yes\nTerms: '+cfg.version+'\nReceipt: '+r.id;$('next').textContent=LIVE?'Apartment Blog Co. will confirm acceptance and send your Square link. No payment has been taken.':'In the live flow, the agreement and receipt go to your business inbox and the client. The client gets their Square link after you accept.';$('reset').hidden=LIVE;$('result').focus();}
-f.addEventListener('submit',e=>{e.preventDefault();if(busy||!cb.checked||!f.reportValidity())return;const data=Object.fromEntries(new FormData(f));data.plan=activePlan;data.agreed=true;data.version=cfg.version;data.token=invite;busy=true;btn.disabled=true;$('status').textContent='';if(LIVE) api("sign",data).then(show).catch(fail);else show({id:'DEMO-0001',signature:f.elements.name.value.trim()});});
+function normalizeWebsite(fieldValue){
+  const value=String(fieldValue||'').trim();
+  if(!value)return '';
+  const candidate=/^https?:\/\//i.test(value)?value:'https://'+value.replace(/^\/\//,'');
+  let url;
+  try{url=new URL(candidate)}catch{throw Error('Enter a website like example.com, or leave this optional field blank.');}
+  if(!/^https?:$/.test(url.protocol)||!url.hostname.includes('.')||url.username||url.password||/\s/.test(value)||candidate.length>250){
+    throw Error('Enter a website like example.com, or leave this optional field blank.');
+  }
+  return candidate;
+}
+f.addEventListener('submit',e=>{e.preventDefault();if(busy||!cb.checked||!f.reportValidity())return;const data=Object.fromEntries(new FormData(f));try{data.website=normalizeWebsite(data.website)}catch(err){$('status').textContent=err.message;f.elements.website.focus();return;}data.plan=activePlan;data.agreed=true;data.version=cfg.version;data.token=invite;busy=true;btn.disabled=true;$('status').textContent='';if(LIVE) api("sign",data).then(show).catch(fail);else show({id:'DEMO-0001',signature:f.elements.name.value.trim()});});
 function toggleApprover(){const more=$('approverMode').value==='different';$('approverFields').hidden=!more;f.elements.approverName.disabled=!more;f.elements.approverEmail.disabled=!more;f.elements.approverName.required=more;}
 $('approverMode').addEventListener('change',toggleApprover);toggleApprover();
 $('reset').onclick=()=>{f.reset();toggleApprover();clearAgree();btn.disabled=false;$('result').hidden=true;configure({plan:'Starter'});};

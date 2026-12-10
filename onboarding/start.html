@@ -10,7 +10,7 @@
 <section class="card"><h2>Your business details</h2><div class="grid">
 <label>Client legal business name<input name="company" autocomplete="organization" required maxlength="180"></label>
 <label>Property name<input name="property" maxlength="160"></label>
-<label>Property website<input type="url" name="website" placeholder="https://" maxlength="250"></label>
+<label>Property website <span class="muted">(optional)</span><input type="text" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" name="website" placeholder="example.com" maxlength="250"></label>
 <label>Property location<input name="location" autocomplete="off" maxlength="160"></label>
 <label>Authorized representative’s full name<input name="name" autocomplete="name" required maxlength="120"></label>
 <label>Title or role<input name="title" autocomplete="organization-title" required maxlength="100"></label>
@@ -72,9 +72,20 @@ function show(r){
  $('next').textContent=ready?'Your signed agreement is complete. A copy goes to your work email for your records. You can continue to Square now.':'Your signed agreement was received, but checkout is temporarily unavailable. Email apartmentblogco@gmail.com for help. No payment has been taken.';
  $('result').focus();
 }
+function normalizeWebsite(fieldValue){
+  const value=String(fieldValue||'').trim();
+  if(!value)return '';
+  const candidate=/^https?:\/\//i.test(value)?value:'https://'+value.replace(/^\/\//,'');
+  let url;
+  try{url=new URL(candidate)}catch{throw Error('Enter a website like example.com, or leave this optional field blank.');}
+  if(!/^https?:$/.test(url.protocol)||!url.hostname.includes('.')||url.username||url.password||/\s/.test(value)||candidate.length>250){
+    throw Error('Enter a website like example.com, or leave this optional field blank.');
+  }
+  return candidate;
+}
 f.addEventListener('submit',e=>{
  e.preventDefault();if(busy||!cb.checked||!f.reportValidity()||!allowedPlans.has(activePlan))return;
- const data=Object.fromEntries(new FormData(f));data.agreed=true;data.version=cfg.version;
+ const data=Object.fromEntries(new FormData(f));try{data.website=normalizeWebsite(data.website)}catch(err){$('status').textContent=err.message;f.elements.website.focus();return;}data.agreed=true;data.version=cfg.version;
  const serialized=JSON.stringify(data);if(serialized!==previousPayload){requestId=Array.from(crypto.getRandomValues(new Uint8Array(16)), x=>x.toString(16).padStart(2,'0')).join('');previousPayload=serialized;}data.requestId=requestId;
  busy=true;btn.disabled=true;btn.textContent='Saving agreement…';$('status').textContent='';
  api('direct-sign',data).then(show).catch(fail);

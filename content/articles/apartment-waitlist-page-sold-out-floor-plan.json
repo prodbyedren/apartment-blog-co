@@ -1,0 +1,43 @@
+{
+  "title": "What to Put on an Apartment Waitlist Page When a Floor Plan Is Sold Out",
+  "category": "Leasing Content",
+  "date": "2026-12-10",
+  "description": "Give renters a useful next step on a sold-out apartment floor plan: clear availability language, a short waitlist form, and one relevant backup.",
+  "intro": [
+    "A renter finds the two-bedroom they want, opens the floor plan, and sees “No units available.” They still have three questions: Is anything expected near my move date? Can someone tell me when it opens? What’s the closest alternative?",
+    "Your apartment waitlist page should answer those questions before asking for an email address. The goal isn’t to keep someone waiting. It’s to give them a useful next step, even if that means looking at another floor plan."
+  ],
+  "sections": [
+    [
+      "Say what you know about availability",
+      "Use a heading that names the floor plan and its current status. “No B2 apartments are available to lease right now” is clearer than “Call for availability” when the team has already checked.",
+      "If you expect a future opening but don’t have a confirmed date, say so. If you don’t know when the next one will open, leave the date out. If the page doesn’t pull from your inventory system, assign someone on the leasing team to update it when availability changes."
+    ],
+    [
+      "Call the form what it actually does",
+      "There’s a difference between joining an ordered waitlist and asking to be notified. If people are only signing up for an email, label the button “Notify me about the B2.” Don’t call it “Reserve my apartment” if it doesn’t reserve anything.",
+      "Keep the form short. If someone is already on the B2 page, carry that floor plan into the form instead of making them select it again. Ask for a name, email, and move-in month. Let renters say whether they’re open to similar layouts. Save the longer questions for when they’re ready to apply.",
+      "On the confirmation screen, tell them what happens next. For example: “You’re on the B2 notification list. We’ll email this address if a B2 becomes available. This request does not reserve an apartment.” Use that wording only if your team actually sends those notices."
+    ],
+    [
+      "Show one alternative and explain the difference",
+      "The next best option isn’t always the next cheapest apartment. Someone choosing the B2 for two bathrooms may not want a cheaper two-bedroom with one bath. Someone who needs a work nook might consider a different layout if it still gives them room for a desk.",
+      "Try this sample copy: “Need two bathrooms? The B3 has two bathrooms and a larger living room, but no separate desk nook. Check current B3 availability.” That gives the renter something to compare without making them reopen every floor plan on the site. Only describe a backup as available if the availability has been checked."
+    ],
+    [
+      "Keep the floor plan page useful when a unit opens",
+      "Put the waitlist option on the floor plan page itself, near the layout and availability information. There’s no need to make renters search the blog for a form. When a unit becomes available, bring back your normal availability or tour button and update any dated copy that still says it’s sold out.",
+      "Before publishing, try the page on a phone. Can you tell in a few seconds what’s unavailable, what the form does, and where to go if you can’t wait? Submit one internal test and check that the leasing team can see the floor plan and move-in month in the system they already use. A good waitlist page is one the renter and your team can both use.",
+      {
+        "paragraph": [
+          "If you’re turning recurring leasing questions into useful website content, ",
+          {
+            "link": "request a complimentary writing sample for your community",
+            "href": "/contact/#request-sample"
+          },
+          "."
+        ]
+      }
+    ]
+  ]
+}

@@ -6,7 +6,7 @@ export async function onRequestPost({request}) {
     const raw = await request.text();
     if (raw.length>10000) return output({ok:false,error:'Please shorten your answers.'},413);
     const data=JSON.parse(raw);
-    if (!['start','offer','sign','status'].includes(data?.action)) return output({ok:false,error:'Invalid request.'},400);
+    if (!['start','offer','sign','direct-sign','status'].includes(data?.action)) return output({ok:false,error:'Invalid request.'},400);
     const upstream=await fetch(scriptUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:raw,redirect:'follow',signal:AbortSignal.timeout(20000)});
     if (!upstream.ok || !(upstream.headers.get('content-type')||'').includes('application/json')) return output({ok:false,error:'The signup service is temporarily unavailable. Email apartmentblogco@gmail.com for help.'},502);
     const result=await upstream.json();

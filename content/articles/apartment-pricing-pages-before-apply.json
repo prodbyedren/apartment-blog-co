@@ -1,0 +1,115 @@
+{
+  "title": "What Renters Should See Before They Tap Apply",
+  "category": "Leasing Content",
+  "date": "2026-12-12",
+  "description": "Show renters what they’ll pay before they apply. Use a sample pricing breakdown and a 15-minute mobile audit to check your apartment website.",
+  "deck": "A sample unit-price breakdown and a 15-minute audit for leasing teams.",
+  "photoFile": "apartment-pricing-pages-before-apply.jpg",
+  "photoAlt": "Hands comparing a printed apartment quote with a price on a smartphone.",
+  "intro": [
+    "A renter finds a one-bedroom for $1,250. They pick a move-in date and tap Apply. Only then do they see two required monthly charges that bring the fixed monthly price to $1,305. The $55 matters. So does where they found it."
+  ],
+  "sections": [
+    [
+      "Show three numbers before asking for an application",
+      "Show the fixed monthly total for the selected unit and lease term. Break out base rent and mandatory fixed charges. List variable bills and optional services separately, and explain how variable charges are calculated when you can. Call a fee optional only if the renter can decline it.",
+      "Next, show what’s due at application and what’s due at move-in. Identify refundable charges and costs that depend on the renter’s situation. If the move-in total depends on a date or deposit decision, say so and show how to get an itemized quote."
+    ],
+    [
+      "What a unit page could show",
+      {
+        "paragraph": [
+          {
+            "em": "Illustrative example, not an actual offer."
+          }
+        ]
+      },
+      {
+        "paragraph": [
+          {
+            "strong": "Fixed monthly total: $1,305."
+          },
+          " $1,250 base rent + $25 required trash service + $30 required technology package."
+        ]
+      },
+      {
+        "paragraph": [
+          {
+            "strong": "Variable or optional:"
+          },
+          " Water billed by usage; reserved parking optional at $40/month."
+        ]
+      },
+      {
+        "paragraph": [
+          {
+            "strong": "Due to apply:"
+          },
+          " $50 nonrefundable application fee per applicant."
+        ]
+      },
+      {
+        "paragraph": [
+          {
+            "strong": "Due at move-in:"
+          },
+          " First month’s rent adjusted for the move-in date, a $300 refundable deposit in this example, and a $100 nonrefundable admin fee. Request an itemized quote for your date."
+        ]
+      },
+      "Put the breakdown above or next to Apply on mobile. If you advertise “one month free,” say which dates and lease terms qualify, when the credit kicks in, and what payments are scheduled."
+    ],
+    [
+      "Take the 15-minute phone test",
+      {
+        "paragraph": [
+          {
+            "strong": "1."
+          },
+          " Open a listing on your phone in a private tab. Pick a unit and lease term."
+        ]
+      },
+      {
+        "paragraph": [
+          {
+            "strong": "2."
+          },
+          " Screenshot the price on the listing and floor-plan pages and as far into the application as you can go without entering personal information or submitting anything."
+        ]
+      },
+      {
+        "paragraph": [
+          {
+            "strong": "3."
+          },
+          " Compare those prices with a current quote for the same unit, date, and term. Circle any required charge that first appears late."
+        ]
+      },
+      {
+        "paragraph": [
+          {
+            "strong": "4."
+          },
+          " Fix the pricing feed or settings, retest, and ask one person on the leasing team to repeat the check whenever fees or specials change."
+        ]
+      },
+      {
+        "paragraph": [
+          "The FTC advises renters to get the monthly total, including mandatory fees, in writing before paying an application or holding fee. A clear unit page helps answer the question sooner. ",
+          {
+            "href": "https://consumer.ftc.gov/consumer-alerts/2026/11/ftc-says-progress-residential-charged-renters-hidden-fees",
+            "link": "FTC consumer guidance"
+          }
+        ]
+      },
+      {
+        "paragraph": [
+          "Want a renter-facing article that explains costs in your community’s own words? ",
+          {
+            "href": "https://apartment-blog-co.pages.dev/",
+            "link": "Request a free sample from Apartment Blog Co."
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -28,6 +28,12 @@ const reservedPhotos = new Set([...articles, ...samples].map(({photoId}) => phot
 const assignedPhotos = new WeakMap();
 const photoFor = (item) => {
   if (assignedPhotos.has(item)) return assignedPhotos.get(item);
+  if (item.photoFile) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*\.jpg$/.test(item.photoFile)) throw new Error('Invalid article photo file');
+    const photo = {url:site+'/assets/blog/'+item.photoFile,alt:item.photoAlt || 'Editorial illustration for '+item.title,local:true};
+    assignedPhotos.set(item,photo);
+    return photo;
+  }
   const topic = item.title + ' ' + item.category + ' ' + item.slug;
   const preferred = photoGroups.filter(([pattern]) => new RegExp(pattern,'i').test(topic)).flatMap(([,ids])=>ids);
   const pool = [...preferred,...photoGroups.flatMap(([,ids])=>ids)];
@@ -38,7 +44,7 @@ const photoFor = (item) => {
   assignedPhotos.set(item,photo);
   return photo;
 };
-const articlePhoto = (item) => { const p = photoFor(item); return `<figure style="margin:1.5rem 0 2rem"><img src="${escape(p.url)}" alt="${escape(p.alt)}" width="1400" height="788" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px" decoding="async"><figcaption style="font-size:.8rem;margin-top:.4rem">Illustrative stock photography · Unsplash</figcaption></figure>`; };
+const articlePhoto = (item) => { const p = photoFor(item); return `<figure style="margin:1.5rem 0 2rem"><img src="${escape(p.url)}" alt="${escape(p.alt)}" width="1400" height="788" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px" decoding="async"><figcaption style="font-size:.8rem;margin-top:.4rem">${p.local ? 'Editorial illustration · Apartment Blog Co.' : 'Illustrative stock photography · Unsplash'}</figcaption></figure>`; };
 
 const featuredSample = samples.find(({slug}) => slug === 'plano-apartment-search');
 const inquiryForm = 'https://docs.google.com/forms/d/e/1FAIpQLScHRhtAh1fnETZthKK8o7rmBUwgf5GxhB9Ln4hJjWhxFA354g/viewform';
@@ -170,6 +176,7 @@ const articleBlock = (block) => {
   if (Array.isArray(block.paragraph)) {
     const paragraph = block.paragraph.map(part => {
       if (typeof part === 'string') return escape(part);
+      if (typeof part.em === 'string') return `<em>${escape(part.em)}</em>`;
       if (typeof part.strong === 'string') return `<strong>${escape(part.strong)}</strong>`;
       const href = new URL(part.href, site);
       if (typeof part.link !== 'string' || href.protocol !== 'https:') throw new Error('Article links must use HTTPS');
@@ -200,7 +207,7 @@ for (const [items, base, label] of [[articles,'/blog/','Blog'],[samples,'/portfo
       ? ` · Updated <time datetime="${escape(item.updated)}">${new Intl.DateTimeFormat('en-US', {dateStyle: 'long', timeZone: 'UTC'}).format(new Date(item.updated))}</time>`
       : item.date ? ` · <time datetime="${escape(item.date)}">${escape(item.date)}</time>` : '';
     const related = items.filter(({slug}) => slug !== item.slug).slice(0,2).map(({slug,title}) => `<li><a href="${base}${slug}/">${escape(title)}</a></li>`).join('');
-    page(base+item.slug+'/',item.title,item.description,`<div class="wrap"><article class="prose"><a class="textlink" href="${base}">← Back to ${label.toLowerCase()}</a><header><p class="eyebrow">${base === '/portfolio/' ? 'Writing sample · ' : ''}${escape(item.category)}</p><h1>${escape(item.title)}</h1><p class="lede">${escape(item.description)}</p><p>By ${brand}${time}</p></header>${articlePhoto(item)}${(item.intro || []).map(articleBlock).join('')}${sections}${faq}${sources}${item.slug === 'reduce-apartment-listing-website-dependence' ? '<section><h2>Explore our work and services</h2><p><a href="/case-studies/">Search performance case study</a> · <a href="/pricing/">Monthly blogging packages</a> · <a href="/contact/#request-sample">Request a complimentary article</a></p></section>' : ''}${related ? `<section><h2>Related reading</h2><ul>${related}</ul></section>` : ''}</article>${cta}</div>`,item);
+    page(base+item.slug+'/',item.title,item.description,`<div class="wrap"><article class="prose"><a class="textlink" href="${base}">← Back to ${label.toLowerCase()}</a><header><p class="eyebrow">${base === '/portfolio/' ? 'Writing sample · ' : ''}${escape(item.category)}</p><h1>${escape(item.title)}</h1><p class="lede">${escape(item.deck || item.description)}</p><p>By ${brand}${time}</p></header>${articlePhoto(item)}${(item.intro || []).map(articleBlock).join('')}${sections}${faq}${sources}${item.slug === 'reduce-apartment-listing-website-dependence' ? '<section><h2>Explore our work and services</h2><p><a href="/case-studies/">Search performance case study</a> · <a href="/pricing/">Monthly blogging packages</a> · <a href="/contact/#request-sample">Request a complimentary article</a></p></section>' : ''}${related ? `<section><h2>Related reading</h2><ul>${related}</ul></section>` : ''}</article>${cta}</div>`,item);
   }
 }
 page(checkoutNextPath, 'After Square checkout', 'What happens after you pay for an Apartment Blog Co. writing plan.', `<div class="wrap">${intro('Apartment Blog Co. onboarding','What happens next','If Square confirmed your payment, you’re all set. There’s no other form to fill out.')}
@@ -214,6 +221,9 @@ async function save(path, data) {
   await writeFile(file,data);
 }
 for (const [path, markup] of pages) await save(path === '/404.html' ? '404.html' : path.slice(1)+'index.html',markup);
+for (const item of articles.filter(item => item.photoFile)) {
+  await save('assets/blog/'+item.photoFile, await readFile(join('content',item.photoFile)));
+}
 for (const file of ['style.css','favicon.svg']) await copyFile(file,join(output,file));
 await save(agreementPath.slice(1), await readFile(agreementPath.slice(1)));
 await save('sign-up/index.html', await readFile('onboarding/start.html'));

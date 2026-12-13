@@ -1,0 +1,66 @@
+{
+  "title": "What to Put in Your Apartment Parking FAQ Before Renters Tour",
+  "category": "Leasing Content",
+  "date": "2026-12-12",
+  "description": "Build an apartment parking FAQ that answers questions about permits, guest parking, pricing, and where to park for a tour.",
+  "intro": [
+    "“Parking available” sounds reassuring until a renter needs to know whether their second car can stay overnight. They shouldn’t have to book a tour to find that out. A short parking FAQ can help them decide whether the community fits their day-to-day life and show up knowing exactly where to park for their tour."
+  ],
+  "photoId": "1746319032815-6f73603db041",
+  "photoAlt": "An empty parking lot in front of an apartment building",
+  "sections": [
+    [
+      "Answer these four questions first",
+      {
+        "paragraph": [
+          "1. ",
+          {
+            "strong": "What comes with the apartment?"
+          },
+          " Say whether a space is included, assigned, or first come, first served. If a second vehicle needs a separate permit, spell that out."
+        ]
+      },
+      {
+        "paragraph": [
+          "2. ",
+          {
+            "strong": "What costs extra?"
+          },
+          " List the current price of reserved, covered, or garage parking where you can keep those prices up to date. Say which options are subject to availability and what happens if the renter’s first choice is full."
+        ]
+      },
+      {
+        "paragraph": [
+          "3. ",
+          {
+            "strong": "Where do guests park?"
+          },
+          " Explain how a guest registers, where they can park, and whether overnight stays have a different rule. If visitors need a plate number and a registration link, put both instructions in one place."
+        ]
+      },
+      {
+        "paragraph": [
+          "4. ",
+          {
+            "strong": "Where do I park for a tour?"
+          },
+          " Name the entrance and give one landmark a driver can actually spot. “Use the entrance on Oak Street and park in the spaces marked Future Resident by the leasing office” is more useful than “visitor parking available.”"
+        ]
+      }
+    ],
+    [
+      "Start with the question your team answered yesterday",
+      "Ask the leasing team for a recent parking question they had to answer by phone. Write the answer in two sentences: what the renter can do, then what they need to do next. For example, if overnight guests must register, explain where they park and how to register before leaving the car.",
+      "Put the FAQ on a page renters can reach from their phones. Link to it from the amenities page and drop the tour-parking directions into your tour confirmation. Have the person who manages permits review the answers when rates or rules change.",
+      {
+        "paragraph": [
+          "Want to see how this could look on your property’s website? ",
+          {
+            "link": "Request a free sample from Apartment Blog Co.",
+            "href": "https://apartment-blog-co.pages.dev/"
+          }
+        ]
+      }
+    ]
+  ]
+}

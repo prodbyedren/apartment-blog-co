@@ -1,0 +1,37 @@
+{
+  "title": "What Should an Apartment Package Locker FAQ Say About Oversized Deliveries?",
+  "category": "Leasing Content",
+  "date": "2026-12-14",
+  "description": "Show residents where oversized deliveries go, what to check when there’s no locker code, and how to get help quickly.",
+  "intro": [
+    "A renter orders a desk for move-in day. The carrier marks it delivered, but there’s no locker code. The renter doesn’t know whether the box is at the leasing office, at their door, or still on the truck.",
+    "If your website only says “package lockers available,” it doesn’t answer that question. Here’s what to put in your FAQ so residents know what to do when a delivery won’t fit."
+  ],
+  "sections": [
+    [
+      "Explain where oversized boxes usually go",
+      "Ask your leasing team what happens when a box is too big or the largest locker is full. Is there a package room? Does the carrier typically deliver to the apartment door? Does the office accept certain packages during business hours? Describe what normally happens without promising what every carrier will do."
+    ],
+    [
+      "Give residents a next step if there’s no code",
+      "Tell them where to look first, such as the delivery photo or tracking notes. Then explain how to reach your team and what to provide. If your staff can only check packages delivered to the office, say so. That helps residents know when they need to contact the carrier instead."
+    ],
+    [
+      "Put the answer where residents will use it",
+      "For a community that accepts oversized packages at its office, the wording could be: “If a box won’t fit in a locker, the carrier may leave it at your door or bring it to the leasing office during business hours. If tracking says delivered but you didn’t get a code, check the delivery photo first. If it shows our office, contact us with your unit and tracking number.”",
+      "Put your actual process on the amenities page and in the move-in email. Prospects can see how deliveries work before they tour, and new residents can find the answer when the box arrives.",
+      {
+        "paragraph": [
+          "Have a renter question your website doesn’t answer yet? ",
+          {
+            "link": "Ask Apartment Blog Co. for a free sample",
+            "href": "https://apartment-blog-co.pages.dev/contact/"
+          },
+          "."
+        ]
+      }
+    ]
+  ],
+  "photoId": "1772546553887-acf215214154",
+  "photoAlt": "A closed cardboard delivery box on a striped rug"
+}

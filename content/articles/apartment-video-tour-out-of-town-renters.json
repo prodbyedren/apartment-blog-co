@@ -1,0 +1,32 @@
+{
+  "title": "What to Show in an Apartment Video Tour for Out-of-Town Renters",
+  "category": "Leasing Content",
+  "date": "2026-12-17",
+  "description": "Show out-of-town renters a practical apartment walkthrough with honest unit labels, useful details, and a clear next step.",
+  "intro": [
+    "A renter relocating from another city can’t pop in to see whether a desk fits under the window. A video that sweeps past the kitchen island and cuts straight to the pool won’t answer that question. Give them one honest walk through the apartment before asking them to apply."
+  ],
+  "sections": [
+    [
+      "Start with the unit label.",
+      "Say whether the video shows the exact apartment, a model, or another home with the same floor plan. If the available unit has different flooring, appliances, or a different balcony setup, note what you can confirm. Put that note beside the video rather than burying it at the bottom of the page."
+    ],
+    [
+      "Film the route someone would actually walk.",
+      "Start at the front door and walk through the living room, kitchen, bedrooms, and bath. Open the pantry and laundry closet. Pause at the awkward spots: the wall where the couch would go, the gap beside the fridge, and the swing of the bedroom door. If you list a measurement, measure it instead of estimating from the footage."
+    ],
+    [
+      "Give the renter a next step.",
+      "Under the video, link to the floor plan and current availability. If it’s a model tour, add a simple option to ask for a walkthrough of the actual unit when one is available. Add captions or a short written summary so someone can get the key details without playing audio.",
+      "A label worth borrowing: “This video shows our B2 model. Ask the leasing team to confirm finishes and layout details for the specific apartment you’re considering.” One sentence like that makes the tour more useful than a polished montage with no context.",
+      {
+        "paragraph": [
+          {
+            "link": "See how Apartment Blog Co. writes for leasing teams.",
+            "href": "https://apartment-blog-co.pages.dev/"
+          }
+        ]
+      }
+    ]
+  ]
+}

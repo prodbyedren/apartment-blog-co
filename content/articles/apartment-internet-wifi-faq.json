@@ -1,0 +1,38 @@
+{
+  "title": "What to Put in Your Apartment Internet and Wi-Fi FAQ",
+  "category": "Leasing Content",
+  "date": "2026-12-18",
+  "description": "Show renters who provides apartment internet, what’s included, and how to get connected before move-in with a clear leasing website FAQ.",
+  "intro": [
+    "A renter who works from home doesn’t just want to know whether your building has internet. They want to know if they can take a video call from their apartment the morning after they move in. “High-speed internet available” doesn’t tell them who to call, what to budget for, or how soon they can get online.",
+    "A short FAQ can answer those questions before the tour."
+  ],
+  "sections": [
+    [
+      "Separate in-unit internet from common-area Wi-Fi",
+      "If Wi-Fi is available in the clubhouse but not included inside apartments, say so. If residents purchase service through a provider, list the providers your team has verified and show renters how to check their exact address and unit number. Don’t promise a speed or provider building-wide if availability varies."
+    ],
+    [
+      "Explain what’s included and who handles setup",
+      "Tell renters whether internet is included in rent, listed as a separate recurring charge, or billed directly by a provider. If equipment, activation, or installation can cost extra, explain where renters can confirm those amounts. Then name the right contact for setup: the leasing office, a building internet support line, or the provider’s signup page.",
+      "Here’s sample wording for a property where residents arrange service themselves:",
+      {
+        "quote": "Internet inside your apartment is billed separately by your provider. Check your exact apartment number with the provider before booking installation. If the installer needs building access, contact our leasing office before your appointment."
+      }
+    ],
+    [
+      "Give renters one thing to do before move-in",
+      "Link the FAQ from your floor plan pages and your move-in email. Ask renters who need internet right away to check whether they can install it themselves or need a technician. If they need an appointment, they can check dates before moving day instead of counting on same-day activation.",
+      "Ask your leasing team to read the page on a phone and answer three questions: Who provides service for this unit? Who bills me? What do I do before I move in? If any answer still takes a phone call, that’s the next line to add.",
+      {
+        "paragraph": [
+          "Need help turning recurring leasing questions into useful website content? ",
+          {
+            "link": "Request a free sample from Apartment Blog Co.",
+            "href": "https://apartment-blog-co.pages.dev/contact/#request-sample"
+          }
+        ]
+      }
+    ]
+  ]
+}

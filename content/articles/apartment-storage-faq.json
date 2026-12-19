@@ -1,0 +1,55 @@
+{
+  "title": "What to Put in Your Apartment Storage FAQ",
+  "category": "Leasing Content",
+  "date": "2026-12-19",
+  "description": "Help renters compare apartment storage by explaining what’s included, what fits, what costs extra, and how to check availability before touring.",
+  "intro": [
+    "A renter with two bikes and a stack of holiday bins needs more than a check mark next to “extra storage.” They need to know what comes with the apartment, whether their stuff will fit, and whether they can get to it without carrying a bike up three flights of stairs. Put those answers on your site so renters can compare floor plans before they tour.",
+    {
+      "paragraph": [
+        {
+          "strong": "Separate included space from optional storage."
+        },
+        " Start with what’s actually part of the apartment: entry closets, pantries, patio closets, or storage rooms. If only some floor plans have a patio closet, say “select apartments” and show renters how to confirm it for their unit. List optional lockers and garages separately. Explain how residents reserve a space, whether there’s a waitlist, and where to check the current fee."
+      ]
+    },
+    {
+      "paragraph": [
+        {
+          "strong": "Measure the doorway, not just the room."
+        },
+        " A 4-by-6-foot locker sounds roomy until a wide tote won’t clear the door. Give the usable width, depth, height, and clear door opening for a representative space. Add a photo with the door open, and note any fixed shelves or posts. If dimensions vary, tell people to ask for measurements of the actual space before reserving."
+      ]
+    },
+    {
+      "paragraph": [
+        {
+          "strong": "Explain how to get there."
+        },
+        " Is the storage on the same floor, down a flight of stairs, or in another building? Where do residents enter with bulky items? If you offer bike storage, say whether it’s a shared rack or an assigned locker, and whether residents bring their own lock."
+      ]
+    },
+    {
+      "paragraph": [
+        {
+          "strong": "Show what to confirm before reserving."
+        },
+        " Link to the property’s storage rules and tell renters where to check permitted items, access hours, current fees, and whether the space is climate-controlled. Here’s an example:"
+      ]
+    },
+    {
+      "quote": "Some apartments have a patio storage closet. Separate storage lockers may be available for an additional monthly charge. Before reserving, ask the leasing office to confirm the dimensions, door opening, access route, and current fee."
+    },
+    "Link the FAQ from your floor plan pages and include it in tour follow-ups when storage comes up. Then test it with a real example: could a renter with a bike and a 26-inch-wide bin use the page to decide what to measure on their tour?",
+    {
+      "paragraph": [
+        "Need help turning recurring leasing questions into useful website content? ",
+        {
+          "link": "Request a free sample from Apartment Blog Co.",
+          "href": "https://apartment-blog-co.pages.dev/"
+        }
+      ]
+    }
+  ],
+  "sections": []
+}

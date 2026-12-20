@@ -62,14 +62,15 @@ const cta = `<section class="callout"><div><p class="eyebrow">Complimentary samp
 const pages = new Map();
 function page(path, title, description, body, article, error = false) {
   const url = site + path;
-  const heading = title + ' | ' + brand;
+  const heading = article?.seoTitle || title + ' | ' + brand;
   const schema = article && JSON.stringify({
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title,
     description, url, mainEntityOfPage: url, inLanguage: 'en-US', image: photoFor(article).url,
     author: {'@type':'Organization', name: brand, url: site},
     publisher: {'@type':'Organization', name: brand, url: site},
     ...(article.date ? {datePublished: article.date} : {}),
-    ...(article.updated ? {dateModified: article.updated} : {})
+    ...(article.updated ? {dateModified: article.updated} : {}),
+    ...(article.keywords?.length ? {keywords: article.keywords} : {})
   }).replaceAll('<', '\\u003c');
   const navLink = (href,label,cls='') => `<a href="${href}"${cls ? ' class="'+cls+'"' : ''}${path === href ? ' aria-current="page"' : ''}>${label}</a>`;
   const navGroup = (label,items) => `<details class="nav-group"><summary>${label}</summary><div class="nav-panel">${items.map(([href,text])=>navLink(href,text)).join('')}</div></details>`;
@@ -81,6 +82,8 @@ ${preview || error ? '<meta name="robots" content="noindex">' : ''}
 ${error ? '' : `<link rel="canonical" href="${escape(url)}"><meta property="og:url" content="${escape(url)}">`}
 <meta property="og:title" content="${escape(heading)}"><meta property="og:description" content="${escape(description)}"><meta property="og:type" content="${article ? 'article' : 'website'}">
 ${article ? `<meta property="og:image" content="${escape(photoFor(article).url)}">` : ''}
+${article?.keywords?.length ? `<meta name="keywords" content="${escape(article.keywords.join(', '))}">` : ''}
+${(article?.tags || []).map(tag => `<meta property="article:tag" content="${escape(tag)}">`).join('')}
 <link rel="stylesheet" href="/style.css"><style>
 .top .bar{gap:.75rem 1.25rem}.top nav{align-items:center;gap:.4rem 1.1rem}.nav-group{position:relative;margin:0}.nav-group summary{cursor:pointer;list-style:none;font-size:.94rem;padding:.5rem 0;white-space:nowrap}.nav-group summary::-webkit-details-marker{display:none}.nav-group summary::after{content:" ▾";font-size:.75em}.nav-group[open] summary::after{content:" ▴"}.nav-panel{position:absolute;top:100%;left:0;z-index:20;min-width:210px;background:var(--white);border:1px solid var(--line);border-radius:.35rem;padding:.4rem;box-shadow:0 8px 24px #23392e18}.nav-panel a{display:block;padding:.6rem .75rem;white-space:nowrap}.nav-panel a:hover{background:#e6eee4}.top nav .nav-start{background:var(--ink);color:var(--white);padding:.6rem .9rem;border-radius:.25rem;font-weight:700}.home-main>.section{padding-block:clamp(1.8rem,3.5vw,3.2rem)}.home-main .home-benefits{grid-template-columns:repeat(4,minmax(0,1fr))}.home-main .home-benefits h3{font-size:1.35rem}.home-main .home-benefits .card{padding:1.15rem}.home-main .sample-feature>div{flex:1 1 420px}.home-main .sample-feature .button{flex:0 0 auto;max-width:100%}
 @media(max-width:900px){.home-main .home-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:570px){.top nav{gap:.3rem .85rem;align-items:center}.nav-panel{position:static;min-width:0;box-shadow:none}.nav-panel a{white-space:normal}.nav-group[open]{flex-basis:100%}.home-main .home-benefits{grid-template-columns:1fr}.home-main .sample-feature>div{flex-basis:100%}}
@@ -179,7 +182,7 @@ const articleBlock = (block) => {
       if (typeof part.em === 'string') return `<em>${escape(part.em)}</em>`;
       if (typeof part.strong === 'string') return `<strong>${escape(part.strong)}</strong>`;
       const href = new URL(part.href, site);
-      if (typeof part.link !== 'string' || href.protocol !== 'https:') throw new Error('Article links must use HTTPS');
+      if (typeof part.link !== 'string' || !['https:', 'mailto:'].includes(href.protocol)) throw new Error('Article links must use HTTPS');
       return `<a href="${escape(href.href)}">${escape(part.link)}</a>`;
     }).join('');
     return `<p>${paragraph}</p>`;

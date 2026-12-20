@@ -1,0 +1,79 @@
+{
+  "title": "What Renters Actually Need to Know About Apartment Parking",
+  "category": "Leasing Content",
+  "date": "2026-12-20",
+  "description": "Build an apartment parking FAQ that explains assigned spaces, garage fees, second cars, overnight guests, and permit rules before renters tour.",
+  "seoTitle": "Apartment Parking FAQ: Fees, Permits & Guest Parking",
+  "keywords": [
+    "apartment parking FAQ",
+    "apartment guest parking",
+    "assigned apartment parking",
+    "apartment parking fees",
+    "parking permits for residents"
+  ],
+  "tags": [
+    "#ApartmentMarketing",
+    "#ApartmentParking",
+    "#LeasingTips",
+    "#MultifamilySEO",
+    "#PropertyManagement"
+  ],
+  "intro": [
+    "“Parking available” doesn’t tell a renter whether their first car gets an assigned space, whether a second vehicle costs extra, or where a friend can park after dinner. A useful apartment parking FAQ answers all three before someone has to call the leasing office."
+  ],
+  "sections": [
+    [
+      "Start with the first car",
+      "Say whether parking is included in rent, required at an extra charge, or optional. Then name what the standard space looks like: unassigned surface parking, an assigned space, or garage access. If covered or reserved parking is available at an extra cost, say what renters should ask about pricing and the waitlist."
+    ],
+    [
+      "Give the second car its own answer",
+      "List how many vehicles a household can register and how additional vehicles are handled. If the rule varies by building or lease, say so rather than quoting one fee for the whole community. This is also a good place to explain how residents register a replacement car."
+    ],
+    [
+      "Write guest parking instructions for a Friday night",
+      "Tell visitors where to enter, where to park, and whether they need a pass or online registration. If overnight guest parking has different rules, give it its own line. Link to the current instructions so a renter can send them directly to a visitor. For a garage, consider including the posted clearance so drivers can check whether their vehicles fit.",
+      "A good parking page makes it easier for renters to picture living there. Review it whenever fees, permits, or guest rules change, and remove old instructions instead of leaving two conflicting versions online."
+    ],
+    [
+      "Contact Apartment Blog Co.",
+      {
+        "paragraph": [
+          "Want a parking FAQ written for your community? Email ",
+          {
+            "link": "apartmentblogco@gmail.com",
+            "href": "mailto:apartmentblogco@gmail.com"
+          },
+          " or ",
+          {
+            "link": "request a free sample from Apartment Blog Co.",
+            "href": "https://apartment-blog-co.pages.dev/"
+          },
+          "."
+        ]
+      }
+    ]
+  ],
+  "faq": [
+    [
+      "What should an apartment parking page cover first?",
+      "Whether a space is included, assigned or optional, and what the renter can expect to pay."
+    ],
+    [
+      "What’s the difference between assigned and reserved parking?",
+      "The terms vary by property. Define what each means at your community and whether a space is guaranteed."
+    ],
+    [
+      "Should parking prices be included?",
+      "If the pricing is current and consistent, yes. Otherwise, explain what changes the price and where renters can get a current quote."
+    ],
+    [
+      "Where should guest parking instructions go?",
+      "Put a short answer on the public parking page and link to the detailed instructions or registration page, when available."
+    ],
+    [
+      "How often should we update the FAQ?",
+      "Update it when parking fees, permits, access, guest rules, or garage availability change. Assign someone on the leasing team to check it."
+    ]
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "How to Write a Self-Guided Apartment Tour Page That Renters Can Actually Use",
+  "category": "Leasing Content",
+  "date": "2026-12-22",
+  "description": "Write a self-guided apartment tour page renters can use, with clear directions, model-unit details, access instructions and a backup plan.",
+  "seoTitle": "Self-Guided Apartment Tour Page Checklist",
+  "keywords": [
+    "self-guided apartment tours",
+    "apartment tour page checklist",
+    "apartment leasing website",
+    "apartment tour instructions"
+  ],
+  "tags": [
+    "#SelfGuidedTours",
+    "#ApartmentMarketing",
+    "#MultifamilyMarketing",
+    "#LeasingTips"
+  ],
+  "intro": [
+    "A renter books a 6 p.m. apartment tour. The confirmation says “meet at the entrance,” but the community has three entrances and the leasing office is closed. They’ve made it all the way to the property and still don’t know where to start.",
+    "A good self-guided tour page answers three questions before a renter leaves home: Where do I go, what will I see, and who can help if I get stuck?"
+  ],
+  "sections": [
+    [
+      "Put the first stop in the first screen",
+      "Give visitors one starting point: the building number, door name or lobby they should look for. Add a map pin or photo of that entrance. Put the same directions in the booking confirmation.",
+      "If guests need an ID, charged phone or app, tell them before they book. Keep access codes and other secured entry instructions in the private confirmation, not on the public page."
+    ],
+    [
+      "Tell renters what they’re actually touring",
+      "Be clear about whether the tour includes the available apartment, a furnished model or a comparable layout. If visitors can view amenities on their own, name them. If some spaces require staff access, say so before the visit.",
+      "One line can prevent confusion: “This tour shows a model apartment. Ask the leasing team to confirm the finishes and features in the home you’re considering.”"
+    ],
+    [
+      "Give visitors a backup plan",
+      "Tell visitors who to contact if the door won’t open, their booking link fails or they arrive late. Give the hours when someone is available to help. Add an accessible-route or guided-tour contact and an easy reschedule option."
+    ],
+    [
+      "Test it like a first-time visitor",
+      "Ask someone who doesn’t know the property to open the page on their phone and follow directions from the street. Can they find the right door, tell whether they’ll see a model and find help without asking you? Fix the first spot where they hesitate.",
+      "A self-guided tour is supposed to make visiting easier. The page should do the same."
+    ],
+    [
+      "For apartment teams",
+      {
+        "paragraph": [
+          "Want a tour guide written for your community? ",
+          {
+            "link": "Request a free sample",
+            "href": "https://apartment-blog-co.pages.dev/contact/#request-sample"
+          },
+          " or email ",
+          {
+            "link": "apartmentblogco@gmail.com",
+            "href": "mailto:apartmentblogco@gmail.com"
+          },
+          "."
+        ]
+      }
+    ]
+  ],
+  "faq": [
+    [
+      "What should a self-guided apartment tour page include?",
+      "The booking link, starting point, what to bring, what visitors can see and how to get help."
+    ],
+    [
+      "Should we publish a door code?",
+      "No. Give secured access instructions privately to booked visitors."
+    ],
+    [
+      "What if we can only show a model unit?",
+      "Label it as a model and explain how to confirm differences."
+    ],
+    [
+      "Where else should we link to the tour guide?",
+      "From booking confirmations, floor-plan pages and leasing emails."
+    ]
+  ]
+}

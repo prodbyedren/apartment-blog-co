@@ -1,0 +1,73 @@
+{
+  "title": "What Should Your Apartment Website Tell Renters About Setting Up Utilities?",
+  "category": "Leasing Content",
+  "date": "2026-12-23",
+  "description": "Help renters set up apartment utilities before move-in with clear instructions on what rent includes, when service starts and how the first bill works.",
+  "seoTitle": "Apartment Utility Setup Guide for Leasing Websites",
+  "keywords": [
+    "apartment utility setup",
+    "apartment move-in checklist",
+    "property management content",
+    "apartment leasing website",
+    "multifamily marketing"
+  ],
+  "tags": [
+    "#ApartmentMarketing",
+    "#PropertyManagement",
+    "#MultifamilyMarketing",
+    "#LeasingTips",
+    "#ApartmentBlogCo"
+  ],
+  "intro": [
+    "A renter has signed their lease and scheduled the movers. Now they need to know which utilities to put in their name before picking up the keys. A straightforward utility setup guide can save your leasing team from answering the same questions over and over."
+  ],
+  "sections": [
+    [
+      "Explain what rent includes",
+      "Separate utilities included in rent from services billed through the property and accounts residents must establish themselves. Water, electricity, gas and trash can all be handled differently. If charges depend on usage or the lease, say so clearly."
+    ],
+    [
+      "Give renters a move-in checklist",
+      "List the services residents need to arrange, the service start date they should request, and any confirmation your office needs before handing over keys. Provide verified provider links where applicable. Don't assume every building uses the same providers."
+    ],
+    [
+      "Clarify the first bill",
+      "Tell renters when to expect their first statement, how to access the resident payment portal and who to contact about billing questions. Distinguish recurring utility charges from one-time setup fees.",
+      "A good utility guide helps people move in with fewer surprises and makes the leasing office easier to reach when they actually need assistance."
+    ],
+    [
+      "Need apartment marketing content that answers real renter questions?",
+      {
+        "paragraph": [
+          {
+            "link": "Request a free sample from Apartment Blog Co.",
+            "href": "https://apartment-blog-co.pages.dev/"
+          }
+        ]
+      },
+      {
+        "paragraph": [
+          "Email: ",
+          {
+            "link": "apartmentblogco@gmail.com",
+            "href": "mailto:apartmentblogco@gmail.com"
+          }
+        ]
+      }
+    ]
+  ],
+  "faq": [
+    [
+      "Should utility fees be listed on apartment websites?",
+      "Yes. Explain confirmed charges and identify anything that varies by usage or lease."
+    ],
+    [
+      "Should the guide name electricity providers?",
+      "Only where that information is accurate for the property. If residents can choose their own provider, explain that."
+    ],
+    [
+      "When should the guide be updated?",
+      "Whenever billing policies, service providers or move-in requirements change."
+    ]
+  ]
+}

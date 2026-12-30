@@ -232,6 +232,7 @@ await save(agreementPath.slice(1), await readFile(agreementPath.slice(1)));
 await save('sign-up/index.html', await readFile('onboarding/start.html'));
 await save('sign-up/continue/index.html', await readFile('onboarding/continue.html'));
 await save('googled46200802941f5e0.html', 'google-site-verification: googled46200802941f5e0.html');
+await save('google279f823a473f949f.html', 'google-site-verification: google279f823a473f949f.html');
 const redirects = [...routes.map(([path]) => path), policyPath].map((path) => [path.slice(0,-1),path]);
 redirects.push(...articles.map(({slug}) => ['/'+slug,'/blog/'+slug+'/']));
 const redirectRules = redirects.map(([from,to]) => `${from}.html ${to} 301\n${from} ${to} 301`);

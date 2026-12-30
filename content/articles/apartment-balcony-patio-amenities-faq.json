@@ -1,0 +1,88 @@
+{
+  "title": "Apartment Balconies and Patios: What Should Your Community Website Tell Renters?",
+  "category": "Leasing Content",
+  "date": "2026-12-30",
+  "description": "Help renters understand apartment balcony and patio availability, outdoor space features, furniture rules and floor-plan differences.",
+  "seoTitle": "Apartment Balcony and Patio FAQ for Leasing Websites | Apartment Blog Co.",
+  "keywords": [
+    "apartment balcony FAQ",
+    "private patio apartments",
+    "multifamily website content",
+    "apartment amenity marketing"
+  ],
+  "tags": [
+    "#ApartmentMarketing",
+    "#MultifamilySEO",
+    "#PropertyManagement",
+    "#ApartmentAmenities"
+  ],
+  "intro": [
+    "A private balcony can be the detail that makes a renter choose one apartment over another. A photo of patio furniture is inviting, but it doesn't tell a prospective resident whether their preferred floor plan includes outdoor space or what they can actually do with it.",
+    "Your website should answer those questions before the tour."
+  ],
+  "sections": [
+    [
+      "Explain which apartments have outdoor space",
+      "Clarify whether balconies and patios are standard, limited to selected units, or available on certain floors. If layouts vary, connect the description to the relevant floor plan and encourage renters to confirm the specific apartment they intend to lease.",
+      "A floor-plan label such as “private patio available in select homes” is more useful than a property-wide promise you cannot consistently fulfill."
+    ],
+    [
+      "Help renters picture their everyday routine",
+      "Where verified, explain whether the outdoor area is covered, screened or open, and whether a storage closet is included. Accurate dimensions or photographs of the actual layout can help residents understand whether their furniture will fit."
+    ],
+    [
+      "Explain community-specific rules",
+      "Ask the management team about outdoor furniture, plants, decorations, cooking equipment and storage. Publish only the current, approved policy and link to the official resident guidelines where available. Avoid giving the impression that every balcony supports every activity."
+    ],
+    [
+      "Keep the photos and floor plans consistent",
+      "Review the pictures whenever the property renovates or changes its available layouts. Label model-home photography clearly, and distinguish shared outdoor amenities from private spaces.",
+      {
+        "paragraph": [
+          "For related questions, see our ",
+          {
+            "link": "apartment storage FAQ",
+            "href": "https://apartment-blog-co.pages.dev/blog/apartment-storage-faq/"
+          },
+          " and ",
+          {
+            "link": "floor-plan furniture fit guide",
+            "href": "https://apartment-blog-co.pages.dev/blog/will-your-couch-fit-apartment-floor-plan/"
+          },
+          "."
+        ]
+      }
+    ],
+    [
+      "Make Your Apartment Website More Useful",
+      "Apartment Blog Co. turns common leasing questions into original, community-specific content that helps prospective residents make informed decisions.",
+      {
+        "paragraph": [
+          {
+            "link": "Request a free writing sample",
+            "href": "https://apartment-blog-co.pages.dev/"
+          },
+          " | ",
+          {
+            "link": "apartmentblogco@gmail.com",
+            "href": "mailto:apartmentblogco@gmail.com"
+          }
+        ]
+      }
+    ]
+  ],
+  "faq": [
+    [
+      "Do all apartments have a balcony or patio?",
+      "Not necessarily. Identify the floor plans or units that offer one and confirm the selected apartment."
+    ],
+    [
+      "Can residents use grills on their patios?",
+      "Refer to the community's current rules and applicable fire-safety requirements. Do not assume grills are permitted."
+    ],
+    [
+      "Should the website list balcony dimensions?",
+      "Yes, when accurate measurements are available. Otherwise, invite renters to ask about the specific unit."
+    ]
+  ]
+}
